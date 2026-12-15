@@ -1,0 +1,1401 @@
+record_id,period,hub,gender,language,program,age_entry,sessions_60d,retained_12m
+1,Aug 2025,Hub B,Girls,Other,Soccer,18,10,0
+2,Nov 2026,Hub A,Boys,Pashto / Dari,Academic support,8,11,1
+3,May 2026,Hub C,Girls,Other,Soccer,14,12,1
+4,Sep 2025,Hub A,Boys,Arabic,Academic support,10,18,1
+5,Apr 2025,Hub C,Boys,Pashto / Dari,Soccer,18,10,0
+6,Jul 2026,Hub C,Boys,Other,Leadership,18,12,1
+7,Oct 2025,Hub B,Girls,Spanish,Soccer,13,1,0
+8,Mar 2026,Hub D,Girls,Other,Leadership,12,9,0
+9,Mar 2026,Hub B,Girls,Swahili / French,Academic support,19,10,0
+10,Aug 2025,Hub D,Boys,Swahili / French,Leadership,13,13,1
+11,Sep 2025,Hub C,Boys,Other,Leadership,14,11,0
+12,Nov 2026,Hub A,Girls,Arabic,Academic support,11,12,1
+13,Jul 2026,Hub B,Another identity,Other,Leadership,14,13,0
+14,Sep 2026,Hub A,Girls,Arabic,Soccer,11,19,1
+15,Apr 2025,Hub B,Boys,Swahili / French,Academic support,17,6,1
+16,Sep 2025,Hub A,Boys,Pashto / Dari,Soccer,13,17,1
+17,Feb 2025,Hub A,Boys,Arabic,Soccer,13,15,1
+18,Dec 2026,Hub B,Girls,Spanish,Academic support,14,20,1
+19,Apr 2026,Hub C,Another identity,Spanish,Academic support,17,14,1
+20,Jun 2025,Hub A,Girls,Spanish,Soccer,9,12,0
+21,Aug 2026,Hub C,Boys,Other,Soccer,10,12,1
+22,Aug 2026,Hub C,Boys,Pashto / Dari,Leadership,13,5,0
+23,Aug 2025,Hub D,Girls,Swahili / French,Soccer,19,21,1
+24,May 2026,Hub B,Girls,Other,Academic support,10,6,1
+25,Mar 2025,Hub D,Boys,Other,Soccer,11,10,1
+26,Dec 2025,Hub D,Girls,Other,Soccer,14,21,0
+27,Feb 2026,Hub D,Boys,Pashto / Dari,Academic support,13,14,1
+28,Jan 2025,Hub B,Boys,Arabic,Academic support,11,16,0
+29,Jul 2026,Hub A,Girls,Spanish,Soccer,12,8,1
+30,Oct 2026,Hub A,Another identity,Other,Leadership,15,6,0
+31,May 2026,Hub D,Boys,Spanish,Soccer,8,22,1
+32,Feb 2026,Hub A,Boys,Arabic,Academic support,12,15,1
+33,Dec 2026,Hub B,Boys,Arabic,Leadership,15,12,1
+34,Oct 2025,Hub D,Girls,Pashto / Dari,Soccer,10,4,0
+35,Oct 2025,Hub A,Boys,Spanish,Soccer,11,14,1
+36,Sep 2025,Hub A,Girls,Spanish,Leadership,14,15,1
+37,Nov 2025,Hub A,Boys,Arabic,Soccer,11,11,1
+38,Apr 2026,Hub C,Boys,Arabic,Leadership,12,12,1
+39,Dec 2025,Hub C,Girls,Spanish,Soccer,11,14,1
+40,Sep 2025,Hub A,Girls,Arabic,Leadership,16,9,0
+41,Mar 2026,Hub A,Girls,Spanish,Academic support,9,13,0
+42,Jan 2026,Hub C,Girls,Spanish,Academic support,14,9,1
+43,Feb 2025,Hub B,Boys,Spanish,Soccer,13,7,0
+44,Sep 2025,Hub C,Another identity,Other,Academic support,13,8,1
+45,Sep 2025,Hub A,Girls,Spanish,Soccer,14,19,1
+46,Feb 2025,Hub B,Boys,Spanish,Soccer,9,13,0
+47,Jan 2025,Hub D,Girls,Spanish,Leadership,18,10,0
+48,Jul 2025,Hub D,Another identity,Arabic,Leadership,14,13,0
+49,Jun 2025,Hub C,Boys,Swahili / French,Leadership,9,10,1
+50,Sep 2026,Hub D,Girls,Swahili / French,Soccer,13,11,1
+51,Oct 2026,Hub A,Girls,Pashto / Dari,Academic support,16,12,1
+52,Aug 2026,Hub B,Girls,Arabic,Soccer,10,11,0
+53,Dec 2025,Hub D,Boys,Spanish,Soccer,12,18,1
+54,May 2026,Hub C,Girls,Spanish,Academic support,11,17,1
+55,May 2026,Hub A,Girls,Spanish,Academic support,14,10,1
+56,Dec 2025,Hub B,Girls,Spanish,Academic support,19,9,1
+57,Nov 2025,Hub A,Boys,Pashto / Dari,Leadership,14,3,1
+58,Dec 2026,Hub D,Boys,Other,Soccer,10,14,1
+59,Nov 2025,Hub A,Girls,Arabic,Leadership,14,9,1
+60,Sep 2026,Hub B,Girls,Arabic,Academic support,12,9,0
+61,Oct 2025,Hub B,Boys,Arabic,Soccer,19,5,0
+62,Jun 2025,Hub B,Girls,Spanish,Soccer,11,20,1
+63,Sep 2026,Hub D,Boys,Swahili / French,Soccer,12,8,1
+64,Feb 2026,Hub A,Boys,Pashto / Dari,Academic support,14,16,1
+65,Feb 2026,Hub A,Girls,Spanish,Academic support,16,12,1
+66,Nov 2026,Hub A,Boys,Spanish,Leadership,18,11,1
+67,Mar 2025,Hub B,Girls,Swahili / French,Soccer,13,12,0
+68,Jul 2026,Hub D,Boys,Other,Soccer,18,5,0
+69,Jun 2025,Hub C,Girls,Other,Soccer,12,12,1
+70,Sep 2025,Hub B,Boys,Pashto / Dari,Soccer,10,6,1
+71,Sep 2026,Hub B,Boys,Arabic,Leadership,14,11,0
+72,Dec 2025,Hub D,Girls,Spanish,Academic support,14,11,0
+73,May 2025,Hub C,Girls,Pashto / Dari,Academic support,19,14,1
+74,Jan 2026,Hub C,Boys,Other,Soccer,15,12,1
+75,Jul 2026,Hub D,Boys,Arabic,Soccer,12,11,1
+76,Oct 2026,Hub A,Boys,Spanish,Soccer,8,18,1
+77,Mar 2025,Hub D,Girls,Pashto / Dari,Soccer,14,11,0
+78,Jun 2026,Hub D,Girls,Other,Leadership,18,14,1
+79,Jul 2026,Hub B,Boys,Arabic,Soccer,10,7,0
+80,Oct 2025,Hub A,Girls,Arabic,Soccer,13,9,1
+81,Jun 2025,Hub A,Boys,Spanish,Soccer,15,0,0
+82,Dec 2025,Hub D,Girls,Swahili / French,Leadership,19,4,0
+83,May 2025,Hub A,Boys,Other,Leadership,11,16,1
+84,Mar 2025,Hub C,Another identity,Swahili / French,Soccer,15,7,0
+85,Jul 2025,Hub C,Girls,Spanish,Soccer,13,12,1
+86,Dec 2025,Hub B,Boys,Spanish,Soccer,14,12,1
+87,Apr 2026,Hub A,Girls,Arabic,Soccer,10,14,1
+88,Jun 2025,Hub A,Girls,Arabic,Academic support,9,21,1
+89,Jul 2025,Hub A,Girls,Swahili / French,Leadership,10,12,1
+90,Mar 2025,Hub C,Girls,Spanish,Academic support,8,9,1
+91,Dec 2025,Hub D,Girls,Pashto / Dari,Soccer,10,13,1
+92,Mar 2025,Hub B,Girls,Spanish,Soccer,16,19,1
+93,Aug 2025,Hub A,Girls,Swahili / French,Academic support,16,15,1
+94,Jun 2025,Hub D,Girls,Other,Soccer,13,18,1
+95,Jan 2025,Hub B,Boys,Other,Leadership,15,11,1
+96,May 2026,Hub B,Boys,Spanish,Leadership,8,5,0
+97,Jan 2025,Hub C,Boys,Arabic,Soccer,14,6,0
+98,May 2025,Hub A,Boys,Spanish,Soccer,15,14,0
+99,Oct 2025,Hub A,Girls,Pashto / Dari,Leadership,8,14,1
+100,Feb 2026,Hub A,Girls,Spanish,Academic support,10,5,0
+101,Dec 2026,Hub A,Girls,Other,Soccer,12,0,0
+102,Mar 2026,Hub B,Boys,Other,Academic support,10,9,1
+103,Aug 2025,Hub A,Boys,Other,Academic support,8,10,0
+104,Dec 2026,Hub A,Girls,Spanish,Soccer,16,5,0
+105,Jun 2026,Hub A,Girls,Spanish,Soccer,13,11,1
+106,Nov 2025,Hub B,Girls,Other,Academic support,11,13,1
+107,Oct 2025,Hub B,Boys,Pashto / Dari,Soccer,19,8,1
+108,Jul 2026,Hub A,Girls,Spanish,Soccer,12,12,1
+109,Jan 2025,Hub B,Boys,Spanish,Soccer,9,13,0
+110,Jan 2025,Hub C,Boys,Spanish,Academic support,10,8,0
+111,Jan 2025,Hub B,Girls,Spanish,Soccer,16,14,1
+112,Apr 2026,Hub B,Boys,Pashto / Dari,Leadership,13,12,1
+113,Nov 2025,Hub A,Girls,Spanish,Soccer,9,12,1
+114,Dec 2026,Hub B,Girls,Other,Academic support,14,15,1
+115,Apr 2026,Hub B,Boys,Arabic,Soccer,10,15,1
+116,Feb 2025,Hub C,Boys,Other,Academic support,14,14,1
+117,Nov 2026,Hub C,Girls,Spanish,Academic support,15,16,1
+118,Oct 2026,Hub B,Boys,Spanish,Soccer,12,21,1
+119,Jul 2025,Hub C,Girls,Spanish,Academic support,14,5,0
+120,Apr 2025,Hub A,Boys,Other,Soccer,15,18,1
+121,Mar 2025,Hub D,Girls,Other,Leadership,8,0,0
+122,May 2026,Hub A,Girls,Arabic,Soccer,16,2,1
+123,Feb 2025,Hub C,Girls,Arabic,Soccer,13,12,0
+124,Jan 2025,Hub A,Boys,Other,Soccer,16,11,1
+125,Aug 2025,Hub B,Boys,Spanish,Soccer,14,7,0
+126,Feb 2025,Hub B,Boys,Arabic,Soccer,18,9,0
+127,Jun 2025,Hub A,Girls,Swahili / French,Academic support,18,8,1
+128,Apr 2025,Hub B,Girls,Other,Academic support,9,12,1
+129,Oct 2026,Hub D,Boys,Spanish,Soccer,9,14,1
+130,Oct 2026,Hub D,Girls,Spanish,Academic support,11,18,1
+131,May 2025,Hub A,Girls,Swahili / French,Soccer,16,17,1
+132,Jul 2026,Hub A,Boys,Spanish,Soccer,12,13,1
+133,Mar 2025,Hub B,Girls,Spanish,Soccer,13,9,1
+134,Apr 2026,Hub D,Boys,Spanish,Soccer,8,14,0
+135,Nov 2026,Hub C,Girls,Other,Soccer,17,14,1
+136,Apr 2026,Hub B,Boys,Other,Soccer,19,11,1
+137,Jun 2025,Hub D,Boys,Other,Soccer,14,18,1
+138,Aug 2025,Hub D,Boys,Arabic,Academic support,19,14,0
+139,Oct 2026,Hub B,Girls,Pashto / Dari,Leadership,18,19,1
+140,Jan 2026,Hub D,Girls,Other,Soccer,12,8,0
+141,Feb 2025,Hub D,Boys,Other,Soccer,15,6,1
+142,Dec 2025,Hub C,Boys,Swahili / French,Soccer,13,11,1
+143,Jan 2026,Hub C,Boys,Spanish,Leadership,14,15,1
+144,Nov 2026,Hub D,Girls,Other,Leadership,15,20,1
+145,Oct 2026,Hub C,Boys,Other,Soccer,9,9,1
+146,Nov 2025,Hub C,Girls,Swahili / French,Leadership,12,5,1
+147,Jul 2025,Hub B,Boys,Spanish,Academic support,13,14,0
+148,Jun 2026,Hub D,Girls,Arabic,Soccer,18,10,1
+149,Oct 2026,Hub A,Boys,Spanish,Academic support,10,13,1
+150,Sep 2025,Hub D,Boys,Spanish,Soccer,8,4,0
+151,Apr 2025,Hub A,Boys,Swahili / French,Soccer,18,11,1
+152,Nov 2026,Hub A,Girls,Pashto / Dari,Soccer,14,6,1
+153,Jun 2025,Hub A,Boys,Other,Leadership,10,6,1
+154,Sep 2026,Hub D,Girls,Swahili / French,Soccer,17,7,0
+155,Nov 2026,Hub C,Girls,Spanish,Academic support,11,9,1
+156,Dec 2026,Hub A,Boys,Spanish,Academic support,17,12,1
+157,Jul 2026,Hub A,Girls,Swahili / French,Soccer,9,15,1
+158,Jun 2025,Hub C,Girls,Other,Academic support,11,11,1
+159,Aug 2025,Hub A,Boys,Other,Leadership,13,5,1
+160,Sep 2026,Hub D,Boys,Spanish,Soccer,14,18,1
+161,Sep 2025,Hub A,Girls,Spanish,Soccer,12,6,0
+162,Dec 2025,Hub C,Boys,Arabic,Academic support,9,9,1
+163,Apr 2026,Hub A,Boys,Swahili / French,Soccer,10,22,1
+164,Jan 2026,Hub C,Boys,Other,Soccer,9,7,1
+165,Sep 2026,Hub D,Boys,Arabic,Soccer,14,17,1
+166,Feb 2026,Hub D,Girls,Other,Soccer,11,17,0
+167,Mar 2026,Hub C,Boys,Arabic,Academic support,10,12,1
+168,Mar 2025,Hub B,Boys,Spanish,Soccer,18,23,1
+169,Apr 2026,Hub B,Girls,Spanish,Academic support,9,16,0
+170,Oct 2026,Hub C,Boys,Spanish,Soccer,9,11,1
+171,Nov 2025,Hub C,Boys,Swahili / French,Academic support,12,9,1
+172,Mar 2026,Hub C,Boys,Arabic,Academic support,13,8,1
+173,Aug 2025,Hub B,Boys,Spanish,Academic support,14,11,1
+174,Mar 2025,Hub C,Girls,Pashto / Dari,Soccer,14,8,0
+175,Oct 2025,Hub B,Boys,Spanish,Soccer,16,15,1
+176,Jun 2026,Hub A,Girls,Spanish,Academic support,11,17,1
+177,Aug 2025,Hub A,Boys,Swahili / French,Soccer,13,5,0
+178,Mar 2025,Hub A,Girls,Spanish,Soccer,17,3,1
+179,Jul 2025,Hub D,Girls,Spanish,Leadership,9,12,1
+180,Oct 2025,Hub C,Girls,Other,Leadership,14,11,1
+181,Dec 2025,Hub B,Boys,Pashto / Dari,Soccer,13,25,1
+182,May 2026,Hub D,Boys,Spanish,Soccer,13,18,1
+183,Mar 2025,Hub A,Girls,Other,Academic support,8,8,1
+184,Dec 2025,Hub B,Girls,Other,Leadership,13,3,0
+185,Jul 2026,Hub B,Boys,Spanish,Leadership,15,13,1
+186,Feb 2025,Hub A,Boys,Spanish,Soccer,12,2,0
+187,Nov 2026,Hub D,Girls,Swahili / French,Soccer,11,11,0
+188,Mar 2026,Hub A,Boys,Arabic,Leadership,14,5,0
+189,Jan 2026,Hub B,Boys,Swahili / French,Academic support,12,11,1
+190,Sep 2025,Hub D,Boys,Spanish,Soccer,8,12,1
+191,Nov 2025,Hub B,Boys,Spanish,Soccer,8,20,1
+192,Oct 2025,Hub A,Girls,Spanish,Academic support,14,9,0
+193,May 2026,Hub C,Boys,Arabic,Soccer,9,6,0
+194,Apr 2025,Hub D,Girls,Spanish,Soccer,8,14,1
+195,Jun 2026,Hub B,Girls,Other,Academic support,13,9,1
+196,May 2025,Hub A,Boys,Spanish,Soccer,10,10,1
+197,Nov 2026,Hub B,Girls,Pashto / Dari,Soccer,8,19,1
+198,Dec 2026,Hub D,Girls,Spanish,Soccer,14,17,1
+199,May 2025,Hub A,Girls,Swahili / French,Soccer,12,10,1
+200,Mar 2026,Hub B,Another identity,Arabic,Soccer,13,0,0
+201,Sep 2026,Hub A,Another identity,Other,Soccer,17,7,0
+202,Mar 2026,Hub D,Boys,Swahili / French,Leadership,13,11,1
+203,Mar 2026,Hub D,Girls,Arabic,Leadership,12,16,0
+204,Jul 2026,Hub A,Boys,Swahili / French,Soccer,9,6,0
+205,Feb 2025,Hub A,Boys,Swahili / French,Soccer,12,6,0
+206,Oct 2025,Hub A,Girls,Other,Academic support,9,4,0
+207,Jan 2025,Hub C,Girls,Spanish,Academic support,17,7,0
+208,Apr 2025,Hub A,Boys,Swahili / French,Soccer,8,8,1
+209,Jan 2026,Hub C,Girls,Swahili / French,Soccer,12,13,1
+210,Mar 2026,Hub C,Girls,Arabic,Leadership,12,13,1
+211,Oct 2026,Hub D,Boys,Pashto / Dari,Soccer,10,11,1
+212,Oct 2025,Hub D,Another identity,Spanish,Soccer,9,5,0
+213,Aug 2026,Hub B,Girls,Spanish,Academic support,14,11,1
+214,Oct 2025,Hub D,Boys,Spanish,Academic support,13,15,1
+215,Feb 2025,Hub D,Boys,Pashto / Dari,Academic support,17,2,0
+216,Mar 2025,Hub D,Girls,Pashto / Dari,Soccer,13,12,0
+217,Sep 2026,Hub D,Girls,Swahili / French,Academic support,15,14,1
+218,Nov 2025,Hub C,Girls,Spanish,Soccer,13,18,1
+219,Jun 2025,Hub A,Boys,Swahili / French,Soccer,14,11,1
+220,Feb 2025,Hub C,Boys,Spanish,Academic support,17,10,1
+221,Jun 2025,Hub A,Boys,Spanish,Soccer,17,10,1
+222,Oct 2026,Hub C,Girls,Arabic,Soccer,13,4,1
+223,Apr 2025,Hub A,Another identity,Arabic,Academic support,11,18,1
+224,Sep 2025,Hub B,Boys,Spanish,Soccer,16,13,1
+225,Aug 2025,Hub A,Boys,Swahili / French,Soccer,9,16,1
+226,Jun 2026,Hub D,Boys,Spanish,Leadership,15,8,1
+227,Oct 2025,Hub B,Girls,Spanish,Soccer,18,15,1
+228,Mar 2026,Hub B,Boys,Spanish,Soccer,11,3,0
+229,Feb 2025,Hub A,Girls,Spanish,Academic support,14,10,0
+230,Nov 2025,Hub C,Boys,Spanish,Academic support,12,11,0
+231,Jan 2026,Hub A,Another identity,Spanish,Academic support,9,13,1
+232,Sep 2025,Hub A,Boys,Spanish,Soccer,16,13,1
+233,Apr 2026,Hub D,Girls,Pashto / Dari,Academic support,19,5,0
+234,Jan 2025,Hub B,Boys,Swahili / French,Academic support,12,13,1
+235,Feb 2025,Hub A,Boys,Spanish,Soccer,12,8,0
+236,Apr 2026,Hub D,Girls,Spanish,Leadership,15,18,1
+237,Mar 2026,Hub A,Girls,Spanish,Soccer,12,15,1
+238,Mar 2025,Hub D,Boys,Swahili / French,Academic support,19,19,1
+239,Feb 2026,Hub A,Boys,Other,Academic support,11,6,0
+240,Jun 2025,Hub A,Girls,Arabic,Leadership,16,15,1
+241,Dec 2025,Hub D,Girls,Spanish,Soccer,12,5,0
+242,Dec 2026,Hub A,Another identity,Spanish,Soccer,10,16,1
+243,May 2025,Hub D,Girls,Spanish,Soccer,13,14,0
+244,Oct 2025,Hub C,Boys,Swahili / French,Academic support,14,7,1
+245,Aug 2026,Hub D,Boys,Spanish,Soccer,19,10,1
+246,Sep 2025,Hub B,Another identity,Other,Academic support,14,11,0
+247,Aug 2026,Hub A,Boys,Other,Academic support,13,13,1
+248,May 2026,Hub B,Girls,Other,Academic support,17,15,1
+249,Jan 2026,Hub A,Boys,Spanish,Soccer,16,14,1
+250,Jul 2025,Hub A,Boys,Swahili / French,Leadership,16,4,0
+251,Jul 2026,Hub B,Boys,Arabic,Soccer,12,6,1
+252,Sep 2025,Hub C,Girls,Swahili / French,Academic support,10,12,1
+253,Nov 2026,Hub A,Girls,Pashto / Dari,Leadership,16,14,1
+254,Aug 2025,Hub A,Boys,Arabic,Soccer,15,20,1
+255,Mar 2025,Hub C,Boys,Spanish,Soccer,15,8,1
+256,May 2026,Hub A,Boys,Spanish,Soccer,14,15,1
+257,Oct 2025,Hub D,Another identity,Arabic,Leadership,10,19,1
+258,Feb 2025,Hub A,Girls,Spanish,Soccer,11,9,0
+259,Aug 2026,Hub A,Girls,Spanish,Soccer,14,8,1
+260,Oct 2025,Hub B,Boys,Spanish,Academic support,11,13,1
+261,Nov 2026,Hub A,Boys,Spanish,Leadership,19,10,1
+262,Dec 2026,Hub B,Girls,Other,Soccer,14,12,1
+263,Oct 2026,Hub C,Girls,Pashto / Dari,Soccer,18,12,1
+264,Apr 2026,Hub B,Girls,Other,Leadership,16,24,1
+265,Jun 2025,Hub B,Girls,Arabic,Academic support,11,12,1
+266,Dec 2025,Hub C,Boys,Spanish,Soccer,9,7,0
+267,Sep 2026,Hub B,Boys,Swahili / French,Soccer,15,8,0
+268,Jul 2025,Hub B,Girls,Pashto / Dari,Soccer,14,16,1
+269,May 2026,Hub B,Girls,Pashto / Dari,Leadership,10,19,1
+270,Jan 2025,Hub A,Boys,Swahili / French,Soccer,15,10,0
+271,Jun 2026,Hub B,Boys,Spanish,Leadership,15,20,1
+272,Oct 2026,Hub D,Girls,Spanish,Leadership,15,22,1
+273,Feb 2025,Hub C,Boys,Other,Soccer,9,15,1
+274,Nov 2026,Hub A,Girls,Spanish,Soccer,14,16,1
+275,Mar 2025,Hub A,Boys,Other,Academic support,12,20,1
+276,Dec 2026,Hub B,Boys,Spanish,Academic support,15,16,1
+277,Dec 2025,Hub A,Girls,Arabic,Leadership,14,10,1
+278,Dec 2025,Hub C,Girls,Other,Soccer,14,16,0
+279,Mar 2025,Hub C,Girls,Spanish,Leadership,10,8,1
+280,Mar 2026,Hub C,Boys,Other,Soccer,14,11,1
+281,Jun 2025,Hub B,Girls,Spanish,Soccer,15,14,1
+282,Jul 2025,Hub A,Girls,Pashto / Dari,Soccer,8,14,1
+283,Mar 2025,Hub B,Girls,Other,Academic support,15,6,0
+284,Aug 2026,Hub A,Boys,Arabic,Soccer,13,10,1
+285,Mar 2025,Hub B,Boys,Arabic,Academic support,14,22,1
+286,Feb 2026,Hub D,Boys,Other,Soccer,13,8,0
+287,Feb 2026,Hub B,Boys,Spanish,Soccer,11,10,1
+288,Aug 2025,Hub C,Girls,Arabic,Soccer,11,17,1
+289,Mar 2025,Hub B,Another identity,Spanish,Leadership,14,6,0
+290,Aug 2025,Hub B,Girls,Other,Academic support,17,13,1
+291,Jul 2025,Hub D,Girls,Other,Soccer,8,5,1
+292,Sep 2025,Hub A,Boys,Other,Soccer,13,3,0
+293,Dec 2025,Hub D,Girls,Other,Leadership,14,24,1
+294,May 2026,Hub A,Girls,Spanish,Academic support,15,16,1
+295,Oct 2026,Hub C,Girls,Spanish,Academic support,14,10,0
+296,Jul 2026,Hub B,Another identity,Other,Soccer,10,7,1
+297,Sep 2026,Hub D,Girls,Swahili / French,Soccer,11,25,1
+298,Mar 2025,Hub A,Boys,Pashto / Dari,Soccer,14,8,0
+299,Jul 2026,Hub D,Boys,Arabic,Soccer,12,0,0
+300,Nov 2026,Hub D,Boys,Arabic,Soccer,10,0,0
+301,Jun 2026,Hub D,Girls,Swahili / French,Soccer,9,14,0
+302,Jul 2026,Hub C,Girls,Arabic,Soccer,9,11,0
+303,Apr 2025,Hub A,Boys,Arabic,Soccer,12,21,1
+304,Aug 2026,Hub C,Boys,Pashto / Dari,Soccer,14,17,1
+305,Feb 2026,Hub B,Girls,Swahili / French,Soccer,8,16,1
+306,May 2025,Hub D,Boys,Spanish,Soccer,19,6,0
+307,Oct 2026,Hub D,Boys,Spanish,Soccer,12,12,1
+308,Apr 2025,Hub C,Boys,Spanish,Soccer,12,15,1
+309,Jul 2025,Hub A,Boys,Spanish,Soccer,8,15,0
+310,Jun 2026,Hub B,Boys,Arabic,Academic support,10,15,1
+311,Jun 2025,Hub C,Boys,Other,Soccer,8,11,1
+312,Nov 2026,Hub D,Girls,Spanish,Soccer,16,9,0
+313,Mar 2025,Hub A,Girls,Spanish,Academic support,13,17,1
+314,Sep 2025,Hub A,Boys,Arabic,Soccer,15,9,1
+315,Jul 2026,Hub C,Boys,Other,Soccer,16,18,0
+316,Mar 2025,Hub D,Girls,Pashto / Dari,Soccer,14,14,1
+317,Sep 2025,Hub D,Boys,Spanish,Soccer,15,9,0
+318,Aug 2025,Hub A,Girls,Swahili / French,Academic support,15,7,1
+319,Apr 2026,Hub C,Boys,Pashto / Dari,Academic support,18,11,1
+320,Sep 2026,Hub A,Boys,Pashto / Dari,Soccer,15,18,1
+321,Apr 2025,Hub A,Girls,Swahili / French,Leadership,15,14,1
+322,Aug 2026,Hub C,Girls,Arabic,Soccer,16,15,1
+323,Apr 2026,Hub B,Boys,Spanish,Soccer,13,15,1
+324,Jun 2025,Hub C,Boys,Arabic,Academic support,14,11,1
+325,Dec 2025,Hub B,Girls,Spanish,Leadership,16,0,0
+326,Apr 2025,Hub A,Girls,Arabic,Academic support,14,11,1
+327,Jun 2025,Hub A,Boys,Swahili / French,Soccer,13,5,1
+328,Dec 2025,Hub A,Boys,Spanish,Leadership,8,13,1
+329,Apr 2026,Hub D,Boys,Pashto / Dari,Soccer,8,15,1
+330,Aug 2025,Hub A,Boys,Other,Soccer,11,11,1
+331,May 2026,Hub A,Boys,Arabic,Soccer,12,12,1
+332,Sep 2026,Hub A,Girls,Swahili / French,Soccer,13,14,1
+333,Apr 2025,Hub D,Boys,Arabic,Soccer,13,9,1
+334,Dec 2025,Hub C,Boys,Arabic,Academic support,16,16,1
+335,Jan 2025,Hub A,Girls,Spanish,Leadership,16,14,1
+336,Jun 2025,Hub A,Girls,Arabic,Soccer,14,7,0
+337,Sep 2025,Hub A,Boys,Other,Soccer,12,16,1
+338,Nov 2025,Hub A,Girls,Pashto / Dari,Soccer,11,4,0
+339,Aug 2025,Hub B,Another identity,Spanish,Soccer,8,11,1
+340,Jun 2025,Hub D,Boys,Pashto / Dari,Soccer,13,9,0
+341,Mar 2025,Hub D,Girls,Pashto / Dari,Soccer,13,13,1
+342,May 2026,Hub D,Girls,Swahili / French,Soccer,12,14,1
+343,Jun 2026,Hub A,Boys,Arabic,Leadership,19,24,1
+344,Dec 2026,Hub C,Boys,Other,Academic support,14,10,1
+345,Aug 2025,Hub B,Girls,Pashto / Dari,Leadership,8,13,1
+346,Mar 2026,Hub B,Boys,Other,Soccer,13,12,0
+347,Feb 2025,Hub B,Girls,Pashto / Dari,Academic support,12,10,1
+348,Jun 2025,Hub C,Girls,Swahili / French,Leadership,13,17,1
+349,Oct 2025,Hub B,Girls,Arabic,Soccer,16,3,0
+350,Aug 2026,Hub D,Boys,Spanish,Soccer,19,12,1
+351,Dec 2026,Hub A,Boys,Pashto / Dari,Soccer,14,17,1
+352,Sep 2025,Hub B,Girls,Pashto / Dari,Leadership,16,8,0
+353,Sep 2026,Hub C,Boys,Pashto / Dari,Soccer,11,14,1
+354,Mar 2025,Hub A,Girls,Spanish,Soccer,17,7,1
+355,Jul 2025,Hub A,Boys,Other,Leadership,10,11,1
+356,Apr 2025,Hub A,Boys,Swahili / French,Academic support,16,11,0
+357,Feb 2026,Hub C,Boys,Swahili / French,Academic support,13,14,1
+358,Sep 2025,Hub D,Boys,Other,Soccer,15,5,0
+359,Jun 2025,Hub B,Girls,Other,Academic support,9,9,0
+360,Sep 2026,Hub B,Girls,Spanish,Leadership,11,12,1
+361,Sep 2026,Hub A,Boys,Swahili / French,Soccer,13,15,1
+362,Jun 2025,Hub A,Girls,Pashto / Dari,Academic support,13,7,1
+363,Jul 2025,Hub A,Boys,Arabic,Soccer,15,13,1
+364,Jul 2026,Hub B,Girls,Arabic,Leadership,8,8,1
+365,Mar 2026,Hub B,Girls,Pashto / Dari,Leadership,15,14,1
+366,Feb 2025,Hub B,Girls,Arabic,Soccer,15,11,1
+367,Dec 2025,Hub C,Boys,Spanish,Academic support,8,10,1
+368,Sep 2026,Hub D,Boys,Spanish,Soccer,10,15,1
+369,Nov 2026,Hub A,Boys,Spanish,Leadership,11,16,1
+370,Jun 2026,Hub A,Girls,Other,Soccer,8,14,1
+371,May 2025,Hub A,Boys,Swahili / French,Academic support,11,11,1
+372,Mar 2025,Hub D,Boys,Arabic,Academic support,18,10,0
+373,Oct 2026,Hub B,Girls,Spanish,Soccer,16,13,1
+374,Feb 2025,Hub D,Boys,Swahili / French,Soccer,16,10,1
+375,Jun 2025,Hub B,Boys,Pashto / Dari,Academic support,11,9,0
+376,Jul 2025,Hub A,Another identity,Spanish,Academic support,16,19,1
+377,Dec 2025,Hub C,Girls,Swahili / French,Soccer,10,20,1
+378,May 2025,Hub A,Boys,Pashto / Dari,Soccer,10,6,1
+379,Oct 2026,Hub D,Boys,Spanish,Soccer,14,19,0
+380,Apr 2026,Hub A,Girls,Other,Soccer,8,13,1
+381,Aug 2025,Hub A,Girls,Arabic,Soccer,13,7,1
+382,Dec 2025,Hub D,Boys,Swahili / French,Academic support,12,14,1
+383,Apr 2025,Hub D,Boys,Swahili / French,Soccer,11,14,0
+384,Feb 2026,Hub C,Boys,Other,Leadership,11,16,1
+385,Sep 2026,Hub B,Another identity,Arabic,Academic support,11,12,1
+386,Jul 2025,Hub C,Boys,Spanish,Soccer,10,16,1
+387,Jan 2026,Hub A,Boys,Pashto / Dari,Leadership,16,8,1
+388,Dec 2026,Hub A,Boys,Spanish,Leadership,11,6,1
+389,Nov 2025,Hub B,Girls,Swahili / French,Soccer,9,9,1
+390,Mar 2025,Hub C,Boys,Spanish,Soccer,12,12,0
+391,Sep 2025,Hub A,Boys,Spanish,Academic support,13,11,1
+392,Apr 2026,Hub C,Another identity,Other,Soccer,12,12,1
+393,Jan 2025,Hub D,Another identity,Pashto / Dari,Academic support,10,3,1
+394,Jan 2026,Hub B,Boys,Spanish,Academic support,15,11,1
+395,Nov 2025,Hub B,Girls,Swahili / French,Soccer,13,15,1
+396,Dec 2026,Hub A,Boys,Spanish,Soccer,10,8,1
+397,Jul 2026,Hub D,Girls,Swahili / French,Academic support,14,19,1
+398,Nov 2026,Hub B,Boys,Other,Academic support,15,10,1
+399,Mar 2025,Hub D,Boys,Spanish,Academic support,8,15,1
+400,Dec 2025,Hub B,Boys,Spanish,Soccer,12,20,1
+401,May 2026,Hub C,Boys,Arabic,Academic support,12,13,1
+402,Nov 2025,Hub B,Girls,Pashto / Dari,Soccer,13,12,1
+403,Oct 2025,Hub B,Boys,Swahili / French,Soccer,12,18,1
+404,Sep 2025,Hub C,Girls,Arabic,Soccer,10,15,1
+405,Jan 2025,Hub A,Girls,Spanish,Soccer,13,11,1
+406,May 2025,Hub C,Girls,Other,Leadership,12,8,0
+407,Dec 2026,Hub D,Girls,Other,Soccer,10,10,1
+408,May 2026,Hub B,Boys,Spanish,Soccer,11,4,0
+409,Mar 2025,Hub A,Boys,Pashto / Dari,Soccer,11,8,0
+410,Oct 2026,Hub D,Girls,Pashto / Dari,Academic support,13,8,0
+411,Jul 2026,Hub A,Boys,Arabic,Soccer,14,5,1
+412,Dec 2025,Hub D,Girls,Other,Soccer,11,11,0
+413,Jul 2025,Hub D,Girls,Spanish,Leadership,14,9,1
+414,Nov 2026,Hub B,Girls,Swahili / French,Soccer,12,17,1
+415,Jun 2026,Hub B,Girls,Arabic,Soccer,10,6,0
+416,Jun 2025,Hub A,Girls,Arabic,Soccer,13,3,0
+417,May 2025,Hub C,Girls,Pashto / Dari,Soccer,18,8,0
+418,Jul 2025,Hub A,Girls,Arabic,Academic support,15,5,0
+419,Jun 2025,Hub D,Girls,Swahili / French,Leadership,14,13,1
+420,Nov 2026,Hub A,Girls,Other,Academic support,17,9,1
+421,Oct 2025,Hub D,Girls,Swahili / French,Leadership,9,3,0
+422,Nov 2026,Hub A,Girls,Spanish,Soccer,17,18,1
+423,May 2025,Hub B,Girls,Arabic,Academic support,14,10,1
+424,Jan 2026,Hub A,Boys,Swahili / French,Soccer,11,4,0
+425,Sep 2026,Hub B,Girls,Spanish,Academic support,12,10,1
+426,Feb 2026,Hub A,Girls,Pashto / Dari,Soccer,12,8,0
+427,Apr 2025,Hub D,Girls,Other,Soccer,15,17,1
+428,Sep 2025,Hub D,Boys,Spanish,Soccer,8,10,0
+429,Dec 2026,Hub D,Girls,Pashto / Dari,Leadership,17,2,0
+430,Jan 2025,Hub B,Girls,Spanish,Soccer,13,11,1
+431,Jul 2025,Hub C,Boys,Spanish,Academic support,14,15,0
+432,Sep 2025,Hub B,Girls,Spanish,Leadership,14,29,1
+433,Jun 2025,Hub D,Girls,Arabic,Leadership,13,3,0
+434,Dec 2026,Hub C,Boys,Spanish,Leadership,17,13,0
+435,Apr 2026,Hub C,Boys,Swahili / French,Academic support,15,17,1
+436,Jan 2026,Hub B,Boys,Pashto / Dari,Soccer,9,13,1
+437,May 2025,Hub C,Another identity,Arabic,Leadership,12,19,1
+438,Aug 2026,Hub C,Boys,Pashto / Dari,Soccer,17,12,1
+439,Apr 2025,Hub B,Girls,Spanish,Academic support,13,8,1
+440,Apr 2025,Hub A,Boys,Swahili / French,Academic support,16,16,0
+441,Nov 2025,Hub A,Girls,Spanish,Soccer,9,4,1
+442,Jun 2026,Hub D,Another identity,Swahili / French,Soccer,14,6,1
+443,Aug 2026,Hub D,Boys,Pashto / Dari,Leadership,14,14,1
+444,Mar 2026,Hub A,Another identity,Other,Soccer,17,10,1
+445,Dec 2025,Hub B,Boys,Spanish,Soccer,11,24,0
+446,Dec 2026,Hub C,Girls,Swahili / French,Soccer,10,7,1
+447,Jun 2025,Hub A,Boys,Arabic,Leadership,8,14,1
+448,Aug 2025,Hub D,Boys,Spanish,Soccer,13,3,1
+449,Sep 2026,Hub A,Girls,Swahili / French,Leadership,14,20,1
+450,Dec 2025,Hub C,Girls,Spanish,Academic support,13,7,1
+451,Jul 2026,Hub B,Girls,Arabic,Soccer,13,5,0
+452,Jul 2025,Hub C,Girls,Arabic,Academic support,17,12,0
+453,Dec 2025,Hub C,Girls,Pashto / Dari,Academic support,18,7,1
+454,Jun 2026,Hub A,Boys,Spanish,Academic support,12,14,0
+455,Jun 2026,Hub A,Girls,Spanish,Soccer,13,19,1
+456,Feb 2025,Hub C,Girls,Arabic,Soccer,16,12,1
+457,Nov 2026,Hub D,Boys,Swahili / French,Leadership,17,20,1
+458,Jun 2026,Hub B,Girls,Pashto / Dari,Soccer,12,6,0
+459,Aug 2025,Hub D,Girls,Swahili / French,Leadership,10,9,0
+460,Sep 2026,Hub D,Boys,Arabic,Soccer,8,5,1
+461,Jul 2025,Hub C,Girls,Spanish,Academic support,14,14,1
+462,Jun 2025,Hub B,Girls,Arabic,Soccer,15,10,0
+463,Jul 2025,Hub A,Girls,Other,Academic support,13,18,1
+464,Sep 2025,Hub C,Boys,Other,Soccer,8,12,1
+465,Jan 2025,Hub D,Boys,Spanish,Leadership,15,8,1
+466,Sep 2025,Hub A,Boys,Pashto / Dari,Soccer,11,10,0
+467,Jul 2026,Hub B,Boys,Spanish,Leadership,11,18,1
+468,Oct 2026,Hub D,Boys,Spanish,Soccer,18,10,0
+469,Jul 2026,Hub C,Girls,Spanish,Academic support,13,6,1
+470,Apr 2025,Hub C,Boys,Pashto / Dari,Soccer,11,11,1
+471,Nov 2025,Hub A,Girls,Other,Soccer,15,13,1
+472,Oct 2026,Hub A,Girls,Pashto / Dari,Leadership,10,10,1
+473,Sep 2026,Hub C,Boys,Pashto / Dari,Academic support,10,12,1
+474,Mar 2025,Hub D,Girls,Spanish,Soccer,8,4,0
+475,Apr 2025,Hub A,Girls,Arabic,Soccer,14,16,1
+476,Jan 2025,Hub A,Another identity,Spanish,Academic support,18,9,0
+477,Nov 2026,Hub A,Girls,Spanish,Soccer,8,17,1
+478,Aug 2026,Hub C,Boys,Other,Soccer,14,16,1
+479,Jun 2026,Hub C,Girls,Other,Soccer,15,8,1
+480,Feb 2025,Hub B,Girls,Spanish,Soccer,8,8,1
+481,Feb 2025,Hub D,Boys,Spanish,Soccer,8,14,1
+482,Feb 2026,Hub C,Boys,Spanish,Soccer,8,17,1
+483,May 2025,Hub B,Girls,Other,Academic support,16,8,1
+484,Jan 2026,Hub A,Girls,Other,Soccer,9,9,1
+485,Mar 2025,Hub A,Girls,Pashto / Dari,Soccer,18,22,1
+486,Oct 2026,Hub B,Boys,Arabic,Soccer,19,14,1
+487,May 2026,Hub D,Girls,Other,Soccer,13,11,1
+488,May 2026,Hub C,Boys,Spanish,Academic support,16,9,1
+489,Jul 2026,Hub D,Boys,Pashto / Dari,Soccer,12,17,1
+490,Dec 2026,Hub A,Girls,Arabic,Academic support,8,13,1
+491,Aug 2026,Hub B,Boys,Pashto / Dari,Soccer,13,13,0
+492,May 2026,Hub B,Girls,Pashto / Dari,Soccer,18,11,1
+493,Jun 2025,Hub A,Boys,Other,Academic support,14,8,1
+494,Sep 2025,Hub C,Girls,Arabic,Soccer,13,13,1
+495,Oct 2025,Hub A,Boys,Arabic,Academic support,15,12,1
+496,Nov 2026,Hub B,Boys,Spanish,Soccer,14,10,0
+497,May 2026,Hub B,Girls,Spanish,Leadership,11,5,0
+498,Feb 2025,Hub B,Girls,Swahili / French,Leadership,14,8,1
+499,Apr 2026,Hub A,Boys,Spanish,Soccer,18,1,1
+500,May 2026,Hub B,Boys,Pashto / Dari,Leadership,11,8,1
+501,Nov 2026,Hub B,Boys,Arabic,Academic support,14,14,1
+502,Mar 2025,Hub A,Boys,Spanish,Soccer,14,9,1
+503,Feb 2025,Hub B,Boys,Swahili / French,Soccer,10,6,1
+504,May 2025,Hub B,Girls,Spanish,Soccer,12,4,0
+505,May 2026,Hub B,Girls,Spanish,Leadership,12,9,1
+506,Oct 2025,Hub A,Girls,Swahili / French,Soccer,15,12,1
+507,Feb 2026,Hub A,Boys,Swahili / French,Soccer,11,13,0
+508,Dec 2025,Hub A,Girls,Pashto / Dari,Academic support,10,6,0
+509,Jul 2026,Hub B,Girls,Pashto / Dari,Soccer,16,14,1
+510,Feb 2025,Hub C,Girls,Spanish,Academic support,10,20,1
+511,Oct 2026,Hub B,Girls,Arabic,Leadership,10,17,1
+512,Oct 2025,Hub A,Boys,Other,Soccer,15,10,0
+513,Jun 2026,Hub C,Boys,Swahili / French,Leadership,17,9,1
+514,Jan 2026,Hub A,Boys,Swahili / French,Leadership,18,10,1
+515,Dec 2026,Hub B,Boys,Spanish,Soccer,16,9,1
+516,Jul 2025,Hub D,Another identity,Arabic,Soccer,10,11,0
+517,Aug 2026,Hub B,Another identity,Swahili / French,Soccer,8,12,1
+518,Oct 2025,Hub B,Girls,Other,Soccer,14,9,1
+519,Dec 2026,Hub A,Boys,Swahili / French,Leadership,10,0,0
+520,Jul 2026,Hub C,Boys,Spanish,Academic support,15,12,0
+521,Feb 2026,Hub D,Girls,Spanish,Leadership,15,8,1
+522,May 2025,Hub C,Boys,Other,Academic support,15,11,1
+523,Apr 2025,Hub D,Boys,Other,Academic support,16,9,1
+524,Aug 2025,Hub A,Boys,Arabic,Academic support,9,7,1
+525,Nov 2026,Hub D,Girls,Spanish,Leadership,8,7,1
+526,Jul 2025,Hub B,Girls,Arabic,Soccer,12,0,0
+527,Dec 2026,Hub D,Boys,Other,Soccer,8,22,1
+528,Jun 2025,Hub D,Girls,Swahili / French,Academic support,19,8,0
+529,Apr 2025,Hub C,Girls,Spanish,Academic support,14,13,1
+530,Jan 2025,Hub D,Girls,Arabic,Soccer,12,4,1
+531,Sep 2025,Hub A,Girls,Spanish,Soccer,10,13,1
+532,Nov 2026,Hub D,Boys,Pashto / Dari,Leadership,12,9,1
+533,May 2026,Hub A,Girls,Spanish,Soccer,15,17,0
+534,Jan 2026,Hub A,Boys,Arabic,Soccer,13,15,0
+535,Mar 2025,Hub B,Girls,Swahili / French,Soccer,11,11,0
+536,Aug 2025,Hub B,Boys,Spanish,Soccer,11,12,0
+537,Mar 2025,Hub C,Boys,Arabic,Soccer,15,9,1
+538,Oct 2026,Hub A,Boys,Swahili / French,Soccer,11,9,1
+539,Jun 2025,Hub C,Girls,Spanish,Soccer,12,14,1
+540,Jan 2025,Hub A,Another identity,Spanish,Leadership,17,13,0
+541,Aug 2025,Hub D,Girls,Spanish,Soccer,11,3,0
+542,Mar 2025,Hub D,Boys,Spanish,Soccer,11,0,0
+543,Aug 2026,Hub B,Girls,Pashto / Dari,Soccer,15,13,1
+544,Jan 2025,Hub B,Girls,Arabic,Academic support,11,16,1
+545,Jun 2026,Hub B,Girls,Swahili / French,Academic support,10,14,1
+546,Jan 2025,Hub D,Boys,Swahili / French,Academic support,13,9,1
+547,Nov 2026,Hub C,Boys,Other,Soccer,12,16,0
+548,Jan 2025,Hub C,Boys,Spanish,Soccer,13,9,1
+549,Jun 2026,Hub C,Girls,Arabic,Leadership,14,16,1
+550,Mar 2026,Hub D,Girls,Spanish,Soccer,14,13,0
+551,May 2025,Hub A,Boys,Pashto / Dari,Soccer,13,13,0
+552,Jun 2026,Hub D,Girls,Arabic,Academic support,19,12,1
+553,Jul 2025,Hub B,Girls,Swahili / French,Soccer,10,18,1
+554,Sep 2025,Hub A,Boys,Spanish,Leadership,10,13,0
+555,Sep 2025,Hub A,Girls,Other,Soccer,14,3,0
+556,Nov 2026,Hub A,Boys,Other,Soccer,10,13,1
+557,Dec 2026,Hub C,Girls,Arabic,Academic support,10,12,1
+558,Jul 2026,Hub C,Boys,Arabic,Leadership,10,6,1
+559,Feb 2025,Hub B,Girls,Swahili / French,Soccer,17,18,1
+560,Dec 2026,Hub D,Boys,Spanish,Soccer,18,12,1
+561,Aug 2025,Hub B,Boys,Spanish,Academic support,17,10,1
+562,Jul 2026,Hub B,Boys,Swahili / French,Soccer,10,17,1
+563,Sep 2026,Hub C,Another identity,Arabic,Academic support,15,12,1
+564,Jan 2026,Hub B,Boys,Other,Academic support,8,13,0
+565,Oct 2026,Hub A,Boys,Swahili / French,Leadership,17,2,0
+566,Feb 2025,Hub C,Another identity,Spanish,Soccer,16,10,1
+567,Oct 2025,Hub A,Girls,Swahili / French,Leadership,16,11,1
+568,Mar 2025,Hub A,Girls,Spanish,Leadership,12,10,1
+569,May 2026,Hub A,Boys,Arabic,Soccer,17,14,0
+570,Aug 2025,Hub B,Boys,Spanish,Soccer,14,4,0
+571,Aug 2026,Hub C,Boys,Arabic,Academic support,13,5,1
+572,Apr 2025,Hub C,Girls,Spanish,Academic support,16,16,1
+573,Feb 2026,Hub D,Girls,Pashto / Dari,Soccer,10,6,0
+574,Apr 2026,Hub B,Girls,Arabic,Soccer,15,15,1
+575,Aug 2026,Hub B,Girls,Pashto / Dari,Academic support,13,15,1
+576,Feb 2025,Hub D,Boys,Arabic,Soccer,15,16,1
+577,Apr 2025,Hub A,Boys,Other,Academic support,10,4,1
+578,Feb 2026,Hub A,Boys,Spanish,Soccer,10,12,1
+579,Jan 2025,Hub C,Girls,Swahili / French,Soccer,12,12,0
+580,Sep 2025,Hub B,Boys,Arabic,Soccer,11,16,0
+581,Jan 2025,Hub D,Girls,Arabic,Academic support,18,16,1
+582,Oct 2025,Hub A,Another identity,Arabic,Academic support,16,9,1
+583,Jul 2026,Hub A,Girls,Other,Soccer,12,8,1
+584,Feb 2025,Hub B,Boys,Other,Academic support,19,13,1
+585,Aug 2025,Hub C,Boys,Spanish,Academic support,14,17,0
+586,Jun 2026,Hub D,Girls,Spanish,Soccer,18,15,1
+587,May 2026,Hub A,Girls,Other,Leadership,14,7,1
+588,Jul 2026,Hub B,Boys,Arabic,Leadership,14,20,1
+589,Nov 2026,Hub C,Boys,Spanish,Leadership,15,9,1
+590,Aug 2025,Hub C,Boys,Spanish,Academic support,8,14,0
+591,May 2025,Hub C,Girls,Spanish,Leadership,15,15,0
+592,Oct 2025,Hub C,Girls,Arabic,Soccer,11,26,1
+593,Oct 2026,Hub C,Boys,Spanish,Soccer,12,9,1
+594,May 2026,Hub A,Boys,Arabic,Academic support,13,8,0
+595,Jan 2025,Hub A,Boys,Arabic,Soccer,16,14,1
+596,Apr 2025,Hub B,Girls,Arabic,Leadership,14,21,1
+597,Aug 2025,Hub A,Boys,Pashto / Dari,Soccer,8,10,1
+598,Mar 2026,Hub B,Boys,Spanish,Soccer,12,2,0
+599,Sep 2025,Hub B,Girls,Arabic,Soccer,11,0,0
+600,Sep 2025,Hub D,Boys,Spanish,Academic support,12,17,1
+601,Mar 2026,Hub C,Girls,Pashto / Dari,Soccer,13,11,1
+602,May 2026,Hub A,Girls,Arabic,Soccer,11,13,0
+603,Sep 2026,Hub B,Boys,Spanish,Soccer,9,9,1
+604,Apr 2026,Hub B,Girls,Spanish,Academic support,14,3,1
+605,Dec 2025,Hub C,Girls,Spanish,Soccer,10,14,1
+606,Aug 2025,Hub C,Boys,Spanish,Soccer,15,11,1
+607,Sep 2026,Hub B,Boys,Swahili / French,Leadership,11,9,0
+608,Jul 2025,Hub D,Boys,Pashto / Dari,Soccer,17,16,1
+609,May 2025,Hub B,Girls,Pashto / Dari,Academic support,14,15,0
+610,Oct 2025,Hub A,Boys,Pashto / Dari,Soccer,16,8,0
+611,Feb 2026,Hub B,Boys,Pashto / Dari,Academic support,14,2,0
+612,Aug 2025,Hub A,Girls,Spanish,Academic support,11,3,1
+613,Oct 2025,Hub C,Girls,Arabic,Leadership,14,19,1
+614,Jul 2026,Hub C,Girls,Spanish,Soccer,14,10,0
+615,Apr 2026,Hub C,Girls,Arabic,Soccer,10,15,1
+616,Jul 2026,Hub B,Girls,Spanish,Soccer,8,4,1
+617,Jun 2025,Hub A,Girls,Other,Leadership,13,3,0
+618,Dec 2025,Hub A,Boys,Other,Soccer,9,13,1
+619,Jul 2026,Hub B,Boys,Spanish,Soccer,17,6,0
+620,Jun 2025,Hub B,Boys,Swahili / French,Soccer,14,10,0
+621,Jan 2025,Hub A,Boys,Other,Academic support,14,16,1
+622,Dec 2025,Hub D,Girls,Pashto / Dari,Soccer,12,14,1
+623,Sep 2025,Hub B,Boys,Swahili / French,Soccer,17,16,1
+624,Jul 2026,Hub A,Girls,Spanish,Soccer,19,8,1
+625,Dec 2025,Hub A,Boys,Swahili / French,Soccer,13,14,1
+626,Feb 2026,Hub A,Girls,Spanish,Leadership,11,11,1
+627,Dec 2025,Hub A,Girls,Arabic,Leadership,11,10,1
+628,Jan 2025,Hub B,Another identity,Spanish,Academic support,18,10,1
+629,Jun 2025,Hub A,Boys,Other,Soccer,10,18,1
+630,Mar 2025,Hub A,Boys,Other,Soccer,8,5,0
+631,Jun 2025,Hub D,Girls,Swahili / French,Soccer,11,20,0
+632,Oct 2025,Hub C,Boys,Other,Soccer,15,1,0
+633,Mar 2025,Hub C,Girls,Spanish,Soccer,17,14,1
+634,Sep 2026,Hub C,Girls,Spanish,Leadership,18,11,1
+635,Sep 2025,Hub C,Girls,Other,Soccer,14,3,0
+636,Nov 2025,Hub B,Girls,Swahili / French,Academic support,13,7,1
+637,Dec 2025,Hub A,Boys,Swahili / French,Leadership,14,10,1
+638,Mar 2026,Hub C,Boys,Pashto / Dari,Soccer,10,10,1
+639,Dec 2025,Hub B,Girls,Swahili / French,Leadership,12,11,0
+640,Feb 2026,Hub C,Another identity,Arabic,Soccer,12,11,1
+641,Aug 2026,Hub D,Boys,Spanish,Academic support,13,10,1
+642,Feb 2025,Hub C,Boys,Other,Soccer,9,12,1
+643,Dec 2026,Hub B,Girls,Swahili / French,Soccer,13,14,1
+644,Dec 2025,Hub A,Boys,Swahili / French,Leadership,8,12,1
+645,Apr 2025,Hub D,Girls,Pashto / Dari,Soccer,15,16,0
+646,Nov 2025,Hub B,Boys,Other,Soccer,11,9,0
+647,Jun 2025,Hub D,Boys,Swahili / French,Soccer,10,13,1
+648,Nov 2025,Hub A,Girls,Swahili / French,Soccer,13,15,1
+649,Feb 2026,Hub A,Boys,Spanish,Soccer,11,11,0
+650,Oct 2026,Hub C,Girls,Pashto / Dari,Academic support,14,8,1
+651,Mar 2025,Hub A,Girls,Other,Soccer,9,18,1
+652,Aug 2025,Hub D,Girls,Spanish,Academic support,12,16,1
+653,Oct 2025,Hub A,Boys,Swahili / French,Soccer,13,12,0
+654,Dec 2026,Hub C,Girls,Spanish,Soccer,13,10,1
+655,Jan 2025,Hub C,Girls,Other,Academic support,12,4,0
+656,Dec 2025,Hub C,Boys,Swahili / French,Soccer,12,11,1
+657,Jul 2025,Hub C,Boys,Other,Soccer,13,11,0
+658,Dec 2025,Hub C,Girls,Swahili / French,Academic support,16,15,1
+659,Sep 2026,Hub D,Girls,Swahili / French,Soccer,11,8,1
+660,Jun 2026,Hub D,Boys,Pashto / Dari,Academic support,13,6,0
+661,Aug 2026,Hub B,Boys,Arabic,Soccer,8,15,1
+662,Dec 2025,Hub A,Boys,Swahili / French,Soccer,13,22,1
+663,Sep 2025,Hub C,Girls,Pashto / Dari,Soccer,13,9,1
+664,Feb 2025,Hub A,Boys,Other,Academic support,15,13,1
+665,Aug 2026,Hub B,Girls,Pashto / Dari,Academic support,18,5,0
+666,Feb 2026,Hub A,Boys,Other,Soccer,8,12,0
+667,Jul 2025,Hub A,Boys,Other,Academic support,14,14,1
+668,Mar 2025,Hub A,Boys,Swahili / French,Academic support,14,12,1
+669,Dec 2025,Hub C,Girls,Other,Soccer,16,16,1
+670,Nov 2026,Hub B,Girls,Swahili / French,Academic support,11,8,1
+671,Jan 2026,Hub A,Girls,Other,Academic support,8,6,0
+672,Aug 2025,Hub C,Boys,Arabic,Soccer,17,1,0
+673,May 2025,Hub D,Girls,Pashto / Dari,Leadership,8,11,1
+674,Nov 2026,Hub C,Girls,Other,Soccer,17,17,1
+675,Jul 2025,Hub C,Boys,Spanish,Soccer,16,9,1
+676,Jan 2026,Hub D,Girls,Spanish,Soccer,18,9,0
+677,Sep 2025,Hub A,Girls,Other,Leadership,11,11,1
+678,Jul 2026,Hub C,Another identity,Pashto / Dari,Soccer,14,13,1
+679,Mar 2025,Hub C,Girls,Pashto / Dari,Soccer,16,15,1
+680,Jan 2026,Hub C,Girls,Spanish,Leadership,10,7,1
+681,Jul 2025,Hub B,Boys,Spanish,Leadership,14,7,1
+682,Jun 2025,Hub A,Girls,Spanish,Soccer,15,9,0
+683,Aug 2025,Hub A,Boys,Spanish,Soccer,11,9,0
+684,Dec 2026,Hub B,Boys,Spanish,Academic support,15,7,1
+685,Feb 2026,Hub C,Girls,Spanish,Soccer,12,13,1
+686,Apr 2026,Hub C,Girls,Spanish,Soccer,13,19,1
+687,Aug 2026,Hub D,Boys,Pashto / Dari,Soccer,12,15,1
+688,Nov 2025,Hub A,Boys,Spanish,Soccer,12,2,0
+689,Mar 2026,Hub B,Girls,Swahili / French,Leadership,13,6,0
+690,Nov 2026,Hub A,Boys,Spanish,Leadership,16,6,1
+691,Jun 2025,Hub D,Boys,Spanish,Soccer,8,5,0
+692,Feb 2026,Hub A,Girls,Spanish,Soccer,13,17,1
+693,Jan 2026,Hub B,Boys,Swahili / French,Soccer,10,12,1
+694,Oct 2025,Hub C,Boys,Other,Leadership,11,20,1
+695,Apr 2025,Hub D,Girls,Spanish,Academic support,12,12,1
+696,May 2025,Hub D,Boys,Arabic,Academic support,8,15,1
+697,Apr 2026,Hub B,Boys,Other,Soccer,11,13,1
+698,Sep 2025,Hub A,Boys,Swahili / French,Soccer,13,15,1
+699,Apr 2026,Hub D,Girls,Arabic,Soccer,14,10,0
+700,Aug 2026,Hub C,Girls,Spanish,Soccer,13,16,1
+701,Jul 2025,Hub D,Boys,Pashto / Dari,Soccer,15,17,1
+702,Apr 2025,Hub A,Boys,Spanish,Soccer,16,3,0
+703,Oct 2026,Hub D,Girls,Swahili / French,Leadership,8,1,0
+704,Dec 2025,Hub D,Girls,Spanish,Soccer,15,11,1
+705,Feb 2026,Hub D,Boys,Other,Leadership,17,14,1
+706,Apr 2026,Hub B,Boys,Other,Soccer,12,14,0
+707,Apr 2026,Hub B,Boys,Pashto / Dari,Soccer,13,13,1
+708,Nov 2025,Hub C,Boys,Arabic,Academic support,18,0,0
+709,Jan 2026,Hub A,Boys,Arabic,Leadership,14,14,1
+710,Oct 2025,Hub C,Boys,Spanish,Academic support,17,7,1
+711,Jun 2025,Hub D,Boys,Other,Soccer,10,9,0
+712,Jan 2025,Hub B,Boys,Pashto / Dari,Soccer,14,12,1
+713,Oct 2026,Hub C,Girls,Swahili / French,Soccer,11,17,1
+714,Aug 2026,Hub A,Boys,Spanish,Soccer,10,15,1
+715,Jan 2025,Hub A,Girls,Arabic,Academic support,12,11,1
+716,Feb 2025,Hub A,Girls,Arabic,Academic support,12,10,1
+717,Nov 2026,Hub B,Girls,Arabic,Soccer,8,6,0
+718,Nov 2025,Hub C,Girls,Spanish,Soccer,12,9,1
+719,Nov 2026,Hub C,Boys,Spanish,Soccer,12,19,1
+720,Mar 2025,Hub A,Girls,Pashto / Dari,Academic support,16,8,1
+721,Oct 2025,Hub B,Boys,Spanish,Soccer,17,13,0
+722,Aug 2025,Hub D,Boys,Spanish,Soccer,16,8,0
+723,Sep 2025,Hub B,Girls,Pashto / Dari,Soccer,8,15,0
+724,Jul 2026,Hub B,Boys,Arabic,Academic support,11,22,1
+725,Nov 2025,Hub D,Boys,Spanish,Soccer,12,18,1
+726,Nov 2026,Hub C,Boys,Spanish,Academic support,14,19,1
+727,Sep 2026,Hub B,Girls,Spanish,Leadership,14,11,1
+728,Jan 2025,Hub D,Girls,Spanish,Soccer,19,7,0
+729,Dec 2026,Hub B,Girls,Spanish,Soccer,15,15,1
+730,Aug 2025,Hub A,Girls,Arabic,Academic support,11,15,1
+731,May 2025,Hub A,Girls,Spanish,Soccer,18,13,1
+732,May 2026,Hub D,Girls,Spanish,Academic support,16,13,1
+733,Nov 2025,Hub A,Girls,Arabic,Soccer,8,13,0
+734,Sep 2025,Hub C,Boys,Arabic,Academic support,10,9,1
+735,Mar 2026,Hub B,Girls,Arabic,Academic support,19,9,0
+736,Dec 2026,Hub A,Boys,Swahili / French,Leadership,12,17,1
+737,Mar 2025,Hub B,Boys,Arabic,Soccer,17,3,0
+738,Apr 2025,Hub D,Girls,Arabic,Leadership,13,8,0
+739,Dec 2025,Hub D,Boys,Other,Academic support,9,8,0
+740,Apr 2025,Hub C,Girls,Arabic,Leadership,16,9,1
+741,Jul 2026,Hub C,Girls,Pashto / Dari,Soccer,19,8,1
+742,Jun 2026,Hub D,Girls,Spanish,Leadership,16,8,1
+743,Mar 2026,Hub B,Girls,Spanish,Academic support,8,9,0
+744,May 2026,Hub B,Boys,Spanish,Leadership,9,9,1
+745,Sep 2026,Hub A,Boys,Spanish,Leadership,10,2,1
+746,Nov 2026,Hub A,Girls,Spanish,Soccer,14,16,1
+747,Aug 2025,Hub C,Girls,Spanish,Soccer,10,13,1
+748,Feb 2025,Hub A,Girls,Arabic,Soccer,16,12,0
+749,Jan 2025,Hub C,Boys,Other,Soccer,15,12,1
+750,Jan 2025,Hub C,Boys,Arabic,Leadership,10,12,1
+751,May 2026,Hub D,Boys,Arabic,Academic support,17,10,0
+752,Apr 2025,Hub B,Girls,Swahili / French,Academic support,12,17,1
+753,Jul 2025,Hub C,Girls,Arabic,Soccer,11,7,0
+754,Nov 2026,Hub B,Girls,Spanish,Academic support,14,15,1
+755,Jul 2026,Hub A,Girls,Spanish,Soccer,16,8,1
+756,Nov 2025,Hub C,Boys,Other,Soccer,14,9,0
+757,Apr 2026,Hub C,Girls,Arabic,Soccer,12,14,1
+758,Nov 2025,Hub D,Girls,Swahili / French,Leadership,14,9,0
+759,Jun 2026,Hub C,Boys,Arabic,Soccer,12,12,1
+760,Jul 2025,Hub C,Boys,Arabic,Soccer,13,12,1
+761,May 2026,Hub B,Girls,Swahili / French,Academic support,12,5,0
+762,May 2025,Hub D,Girls,Pashto / Dari,Soccer,16,11,0
+763,Aug 2025,Hub A,Girls,Spanish,Leadership,13,15,1
+764,Mar 2025,Hub B,Another identity,Arabic,Soccer,11,8,1
+765,Oct 2025,Hub D,Girls,Other,Soccer,16,6,0
+766,Jul 2026,Hub A,Boys,Swahili / French,Soccer,8,19,1
+767,Jun 2026,Hub B,Another identity,Other,Leadership,15,8,1
+768,Feb 2025,Hub C,Boys,Swahili / French,Soccer,12,13,1
+769,Jun 2026,Hub A,Boys,Spanish,Leadership,12,14,1
+770,Jun 2026,Hub B,Girls,Other,Leadership,9,9,1
+771,Aug 2026,Hub C,Another identity,Swahili / French,Soccer,16,15,1
+772,Jan 2026,Hub B,Boys,Spanish,Soccer,8,9,1
+773,Jan 2025,Hub C,Girls,Spanish,Leadership,9,14,0
+774,May 2025,Hub B,Girls,Spanish,Soccer,13,17,1
+775,Nov 2026,Hub C,Girls,Arabic,Soccer,8,19,1
+776,Jun 2025,Hub B,Girls,Spanish,Soccer,11,8,0
+777,Jan 2025,Hub A,Boys,Pashto / Dari,Academic support,17,5,0
+778,Feb 2025,Hub C,Girls,Spanish,Academic support,10,9,1
+779,Jun 2026,Hub B,Girls,Spanish,Soccer,15,1,1
+780,Sep 2026,Hub B,Another identity,Pashto / Dari,Leadership,9,14,1
+781,Sep 2025,Hub D,Another identity,Spanish,Leadership,16,11,1
+782,Mar 2026,Hub C,Boys,Other,Academic support,13,10,1
+783,Oct 2026,Hub C,Boys,Pashto / Dari,Soccer,14,13,1
+784,Jun 2026,Hub A,Boys,Spanish,Soccer,16,3,1
+785,Jul 2026,Hub B,Boys,Arabic,Soccer,18,9,1
+786,Jan 2026,Hub B,Boys,Spanish,Leadership,12,18,1
+787,Apr 2026,Hub C,Boys,Spanish,Leadership,15,12,1
+788,Feb 2025,Hub A,Boys,Pashto / Dari,Leadership,11,10,0
+789,Mar 2025,Hub B,Boys,Other,Academic support,17,16,1
+790,Jun 2026,Hub B,Boys,Swahili / French,Leadership,15,22,1
+791,Sep 2025,Hub B,Boys,Other,Leadership,16,4,0
+792,Oct 2026,Hub C,Girls,Arabic,Soccer,10,21,1
+793,Sep 2026,Hub A,Girls,Pashto / Dari,Academic support,16,11,1
+794,Jul 2025,Hub B,Girls,Spanish,Soccer,14,5,0
+795,Aug 2025,Hub A,Another identity,Arabic,Academic support,8,12,1
+796,Oct 2025,Hub C,Boys,Arabic,Soccer,13,13,1
+797,Jan 2025,Hub A,Boys,Spanish,Soccer,11,4,0
+798,Dec 2026,Hub B,Girls,Swahili / French,Leadership,8,15,1
+799,Aug 2025,Hub B,Girls,Other,Soccer,17,8,0
+800,Mar 2026,Hub B,Another identity,Other,Soccer,13,15,1
+801,Jul 2026,Hub D,Girls,Spanish,Soccer,13,10,1
+802,Apr 2025,Hub C,Girls,Arabic,Soccer,13,10,1
+803,Sep 2025,Hub B,Girls,Swahili / French,Soccer,15,6,0
+804,May 2025,Hub D,Girls,Other,Soccer,13,10,0
+805,May 2025,Hub C,Girls,Spanish,Soccer,11,6,1
+806,Jul 2025,Hub D,Boys,Spanish,Soccer,13,12,0
+807,Dec 2025,Hub C,Girls,Arabic,Academic support,10,10,1
+808,Nov 2026,Hub A,Boys,Other,Leadership,9,5,0
+809,Oct 2026,Hub C,Girls,Other,Soccer,11,6,0
+810,Aug 2026,Hub B,Girls,Arabic,Soccer,12,16,1
+811,Mar 2025,Hub D,Boys,Swahili / French,Soccer,15,14,1
+812,Jan 2025,Hub D,Boys,Spanish,Soccer,13,3,0
+813,Dec 2026,Hub B,Boys,Spanish,Leadership,8,10,1
+814,Feb 2026,Hub C,Girls,Swahili / French,Leadership,14,18,1
+815,Aug 2026,Hub C,Girls,Arabic,Soccer,16,18,1
+816,May 2025,Hub B,Boys,Arabic,Soccer,13,24,1
+817,Jun 2025,Hub D,Girls,Arabic,Soccer,11,11,0
+818,Jun 2025,Hub A,Girls,Pashto / Dari,Soccer,11,12,1
+819,Nov 2026,Hub A,Boys,Swahili / French,Soccer,10,14,1
+820,Jan 2026,Hub C,Girls,Spanish,Academic support,11,10,1
+821,Aug 2025,Hub B,Girls,Spanish,Soccer,11,7,1
+822,May 2025,Hub B,Boys,Spanish,Soccer,17,8,0
+823,Oct 2025,Hub D,Boys,Spanish,Leadership,11,19,0
+824,May 2026,Hub C,Girls,Spanish,Academic support,14,8,1
+825,Apr 2026,Hub D,Girls,Other,Soccer,17,4,1
+826,Jan 2025,Hub D,Boys,Spanish,Leadership,14,13,1
+827,Mar 2026,Hub C,Boys,Other,Soccer,16,10,0
+828,Jan 2025,Hub A,Boys,Spanish,Soccer,19,12,0
+829,Apr 2025,Hub B,Girls,Swahili / French,Leadership,10,4,0
+830,Jul 2025,Hub C,Girls,Other,Soccer,10,8,0
+831,Nov 2026,Hub C,Boys,Other,Leadership,11,9,1
+832,Mar 2025,Hub B,Boys,Spanish,Leadership,19,13,0
+833,May 2025,Hub A,Girls,Pashto / Dari,Soccer,14,23,1
+834,Sep 2026,Hub A,Girls,Spanish,Soccer,10,3,0
+835,May 2025,Hub B,Boys,Spanish,Soccer,8,3,0
+836,Jul 2026,Hub D,Girls,Other,Soccer,9,12,1
+837,Sep 2026,Hub D,Girls,Pashto / Dari,Leadership,11,13,1
+838,Feb 2026,Hub B,Another identity,Other,Soccer,15,12,1
+839,May 2025,Hub C,Girls,Arabic,Academic support,16,17,1
+840,Jun 2026,Hub D,Girls,Swahili / French,Leadership,16,2,0
+841,Mar 2026,Hub C,Girls,Other,Soccer,15,6,0
+842,Jan 2025,Hub C,Girls,Spanish,Leadership,10,15,1
+843,Nov 2025,Hub A,Boys,Arabic,Soccer,8,18,1
+844,Jun 2025,Hub B,Boys,Spanish,Academic support,8,11,1
+845,May 2026,Hub D,Boys,Arabic,Academic support,16,14,0
+846,Jan 2026,Hub B,Boys,Other,Soccer,17,13,1
+847,Apr 2025,Hub A,Boys,Arabic,Soccer,12,9,1
+848,Aug 2026,Hub A,Boys,Spanish,Academic support,10,3,1
+849,Jan 2026,Hub D,Girls,Spanish,Soccer,16,10,1
+850,Mar 2026,Hub A,Boys,Spanish,Soccer,12,21,0
+851,Jul 2026,Hub D,Girls,Spanish,Leadership,17,10,1
+852,Aug 2025,Hub A,Girls,Swahili / French,Leadership,12,11,0
+853,Nov 2026,Hub B,Boys,Arabic,Soccer,16,14,0
+854,Jul 2025,Hub D,Boys,Swahili / French,Leadership,10,7,1
+855,May 2026,Hub C,Boys,Other,Academic support,16,9,0
+856,Sep 2026,Hub A,Girls,Arabic,Academic support,11,6,1
+857,Feb 2026,Hub A,Boys,Spanish,Soccer,13,6,1
+858,Feb 2026,Hub C,Girls,Swahili / French,Soccer,11,16,1
+859,Aug 2026,Hub D,Girls,Spanish,Soccer,13,5,0
+860,Sep 2026,Hub C,Boys,Pashto / Dari,Soccer,15,5,0
+861,Sep 2025,Hub A,Boys,Other,Academic support,16,8,0
+862,Mar 2025,Hub A,Boys,Arabic,Soccer,13,8,1
+863,Nov 2025,Hub D,Girls,Spanish,Leadership,12,6,1
+864,Aug 2026,Hub D,Girls,Pashto / Dari,Academic support,11,8,1
+865,Mar 2026,Hub D,Girls,Other,Academic support,11,9,1
+866,Feb 2025,Hub C,Girls,Spanish,Leadership,16,17,1
+867,Dec 2026,Hub A,Boys,Other,Academic support,9,11,1
+868,Sep 2025,Hub A,Boys,Spanish,Soccer,10,5,1
+869,Jul 2026,Hub D,Girls,Spanish,Soccer,11,9,0
+870,Oct 2025,Hub C,Girls,Other,Soccer,11,8,1
+871,May 2025,Hub A,Girls,Arabic,Soccer,11,11,1
+872,Feb 2025,Hub D,Boys,Swahili / French,Soccer,14,5,0
+873,Jun 2026,Hub B,Boys,Arabic,Academic support,15,4,0
+874,Nov 2026,Hub C,Girls,Swahili / French,Soccer,15,16,1
+875,Oct 2025,Hub A,Boys,Spanish,Soccer,9,16,1
+876,Oct 2025,Hub C,Boys,Other,Academic support,15,19,1
+877,Jun 2026,Hub B,Boys,Pashto / Dari,Academic support,16,13,0
+878,Feb 2025,Hub B,Girls,Spanish,Academic support,12,9,1
+879,Aug 2025,Hub C,Boys,Pashto / Dari,Soccer,11,12,1
+880,May 2026,Hub C,Another identity,Spanish,Soccer,8,11,1
+881,May 2025,Hub D,Boys,Pashto / Dari,Soccer,11,9,0
+882,Sep 2025,Hub D,Boys,Arabic,Leadership,17,6,0
+883,Jun 2026,Hub A,Girls,Spanish,Soccer,10,8,1
+884,Mar 2026,Hub D,Boys,Swahili / French,Soccer,12,9,0
+885,Jan 2025,Hub D,Girls,Swahili / French,Soccer,19,13,0
+886,Apr 2026,Hub A,Another identity,Pashto / Dari,Soccer,12,13,1
+887,Jul 2025,Hub C,Boys,Arabic,Soccer,15,14,1
+888,Dec 2026,Hub B,Boys,Swahili / French,Soccer,16,7,1
+889,Jan 2026,Hub D,Boys,Spanish,Leadership,14,0,0
+890,Feb 2026,Hub B,Girls,Swahili / French,Leadership,12,5,0
+891,Oct 2026,Hub B,Boys,Swahili / French,Leadership,14,6,1
+892,Apr 2026,Hub C,Girls,Spanish,Soccer,8,15,1
+893,Apr 2026,Hub A,Girls,Other,Leadership,15,3,1
+894,Dec 2026,Hub B,Girls,Pashto / Dari,Soccer,16,12,0
+895,Apr 2025,Hub A,Boys,Spanish,Academic support,15,9,1
+896,Aug 2025,Hub A,Boys,Spanish,Soccer,16,0,0
+897,Aug 2025,Hub A,Girls,Other,Soccer,16,8,0
+898,Aug 2025,Hub D,Girls,Spanish,Leadership,14,11,0
+899,Aug 2025,Hub B,Girls,Swahili / French,Academic support,9,19,1
+900,Jun 2026,Hub C,Boys,Other,Soccer,17,15,0
+901,Apr 2025,Hub C,Girls,Swahili / French,Leadership,13,11,1
+902,Apr 2026,Hub A,Boys,Pashto / Dari,Soccer,14,11,1
+903,Oct 2026,Hub C,Boys,Other,Academic support,9,20,1
+904,Aug 2025,Hub D,Boys,Pashto / Dari,Soccer,12,9,0
+905,Nov 2026,Hub B,Boys,Spanish,Academic support,14,9,1
+906,Nov 2026,Hub C,Girls,Pashto / Dari,Academic support,13,15,1
+907,Oct 2026,Hub B,Girls,Swahili / French,Soccer,11,3,0
+908,Dec 2026,Hub B,Boys,Arabic,Soccer,16,0,0
+909,Nov 2025,Hub B,Girls,Arabic,Soccer,14,6,0
+910,Dec 2026,Hub B,Boys,Pashto / Dari,Leadership,15,3,0
+911,Jan 2026,Hub C,Boys,Pashto / Dari,Soccer,17,16,1
+912,May 2026,Hub D,Girls,Arabic,Soccer,11,8,0
+913,Sep 2026,Hub C,Girls,Other,Soccer,8,19,0
+914,Aug 2026,Hub B,Boys,Spanish,Academic support,17,8,1
+915,Feb 2025,Hub D,Another identity,Other,Soccer,16,22,1
+916,Oct 2026,Hub A,Girls,Spanish,Leadership,14,17,1
+917,Dec 2025,Hub D,Boys,Arabic,Soccer,13,18,0
+918,Mar 2026,Hub D,Boys,Other,Soccer,9,17,1
+919,Dec 2025,Hub C,Girls,Arabic,Soccer,15,14,0
+920,Oct 2026,Hub D,Boys,Spanish,Leadership,14,4,0
+921,Sep 2026,Hub A,Girls,Other,Academic support,12,10,1
+922,Feb 2026,Hub D,Girls,Arabic,Soccer,12,9,1
+923,Nov 2025,Hub B,Boys,Pashto / Dari,Soccer,13,4,1
+924,Aug 2025,Hub D,Girls,Arabic,Academic support,15,12,1
+925,Sep 2025,Hub A,Girls,Spanish,Soccer,13,11,0
+926,Jan 2026,Hub D,Girls,Other,Leadership,10,7,0
+927,Oct 2025,Hub D,Boys,Arabic,Leadership,9,7,1
+928,Apr 2025,Hub A,Boys,Spanish,Soccer,10,3,0
+929,Jun 2026,Hub A,Another identity,Other,Soccer,15,12,1
+930,Dec 2026,Hub C,Girls,Arabic,Leadership,9,11,1
+931,Mar 2026,Hub C,Girls,Pashto / Dari,Academic support,11,16,1
+932,Apr 2025,Hub A,Girls,Other,Leadership,17,15,1
+933,May 2025,Hub C,Girls,Swahili / French,Soccer,13,12,1
+934,Aug 2025,Hub B,Girls,Spanish,Soccer,8,9,1
+935,Jul 2025,Hub A,Girls,Spanish,Soccer,11,13,1
+936,Apr 2025,Hub B,Boys,Arabic,Soccer,12,15,1
+937,Aug 2025,Hub D,Girls,Spanish,Leadership,17,7,0
+938,Aug 2026,Hub A,Girls,Arabic,Soccer,11,4,0
+939,Aug 2026,Hub B,Boys,Pashto / Dari,Soccer,14,10,1
+940,Jun 2026,Hub B,Boys,Swahili / French,Leadership,14,16,1
+941,Jul 2025,Hub B,Boys,Pashto / Dari,Soccer,14,16,0
+942,Sep 2026,Hub A,Girls,Other,Leadership,10,9,0
+943,Apr 2025,Hub A,Girls,Pashto / Dari,Soccer,11,7,0
+944,Nov 2026,Hub A,Girls,Pashto / Dari,Soccer,10,9,1
+945,Sep 2026,Hub D,Boys,Arabic,Academic support,14,15,1
+946,Jul 2026,Hub C,Girls,Spanish,Academic support,12,1,1
+947,Mar 2025,Hub A,Girls,Other,Academic support,19,6,0
+948,Mar 2026,Hub A,Girls,Pashto / Dari,Soccer,12,9,1
+949,Sep 2025,Hub B,Boys,Spanish,Soccer,16,13,0
+950,May 2026,Hub D,Girls,Other,Academic support,12,3,0
+951,Aug 2025,Hub B,Boys,Other,Academic support,13,7,0
+952,Sep 2026,Hub A,Boys,Swahili / French,Academic support,10,10,1
+953,Aug 2025,Hub D,Girls,Swahili / French,Soccer,12,15,1
+954,Apr 2025,Hub A,Girls,Spanish,Leadership,13,3,0
+955,Jun 2026,Hub D,Boys,Spanish,Soccer,12,12,1
+956,Jun 2025,Hub D,Girls,Pashto / Dari,Academic support,8,12,1
+957,Oct 2025,Hub C,Boys,Swahili / French,Academic support,8,11,1
+958,Feb 2026,Hub C,Girls,Spanish,Soccer,16,8,1
+959,Sep 2025,Hub B,Girls,Arabic,Soccer,13,12,0
+960,Dec 2025,Hub C,Boys,Spanish,Soccer,19,11,0
+961,May 2026,Hub B,Girls,Spanish,Academic support,14,18,1
+962,Nov 2026,Hub A,Boys,Swahili / French,Leadership,14,12,1
+963,Oct 2025,Hub A,Girls,Spanish,Soccer,16,9,0
+964,Aug 2025,Hub C,Boys,Swahili / French,Soccer,12,15,1
+965,Oct 2025,Hub A,Girls,Swahili / French,Soccer,14,14,1
+966,Feb 2025,Hub B,Boys,Spanish,Soccer,12,11,0
+967,Jul 2026,Hub D,Boys,Other,Academic support,12,6,0
+968,Jul 2025,Hub D,Girls,Spanish,Soccer,11,6,1
+969,May 2026,Hub D,Girls,Other,Leadership,19,17,1
+970,May 2025,Hub C,Boys,Swahili / French,Soccer,10,18,1
+971,Jan 2025,Hub B,Girls,Other,Academic support,17,3,0
+972,Nov 2025,Hub B,Girls,Pashto / Dari,Leadership,18,10,1
+973,Apr 2026,Hub C,Girls,Swahili / French,Academic support,13,19,1
+974,Mar 2025,Hub B,Boys,Spanish,Soccer,13,13,1
+975,Feb 2025,Hub A,Girls,Arabic,Soccer,16,9,0
+976,Mar 2026,Hub A,Boys,Arabic,Soccer,18,2,0
+977,May 2026,Hub A,Boys,Other,Leadership,16,10,1
+978,Oct 2025,Hub C,Boys,Spanish,Soccer,19,6,0
+979,Apr 2026,Hub C,Boys,Pashto / Dari,Leadership,10,14,1
+980,Jun 2025,Hub A,Girls,Spanish,Academic support,12,2,1
+981,Apr 2026,Hub B,Girls,Spanish,Academic support,13,11,0
+982,Oct 2026,Hub A,Boys,Arabic,Soccer,19,17,1
+983,Nov 2026,Hub C,Boys,Spanish,Soccer,14,19,1
+984,Dec 2026,Hub B,Boys,Spanish,Soccer,14,10,1
+985,Aug 2025,Hub D,Girls,Spanish,Soccer,17,8,1
+986,May 2026,Hub A,Girls,Other,Leadership,12,8,1
+987,May 2025,Hub A,Girls,Swahili / French,Soccer,14,12,1
+988,Mar 2025,Hub D,Girls,Pashto / Dari,Soccer,12,11,1
+989,Oct 2025,Hub B,Boys,Arabic,Soccer,15,10,0
+990,Jan 2026,Hub C,Boys,Pashto / Dari,Academic support,9,8,1
+991,Apr 2025,Hub C,Girls,Arabic,Academic support,13,8,1
+992,May 2026,Hub C,Girls,Other,Soccer,12,16,1
+993,Dec 2026,Hub C,Boys,Swahili / French,Soccer,13,13,1
+994,Dec 2025,Hub D,Boys,Other,Leadership,12,11,0
+995,Jun 2026,Hub A,Girls,Other,Soccer,14,16,1
+996,May 2025,Hub B,Girls,Spanish,Soccer,13,18,1
+997,Jul 2026,Hub A,Boys,Spanish,Soccer,8,12,0
+998,Sep 2025,Hub A,Boys,Spanish,Leadership,15,11,1
+999,Jun 2026,Hub A,Girls,Spanish,Soccer,19,17,1
+1000,Oct 2026,Hub A,Boys,Arabic,Leadership,15,12,1
+1001,Aug 2026,Hub A,Boys,Other,Leadership,13,7,1
+1002,Jan 2025,Hub D,Boys,Other,Soccer,12,21,1
+1003,Dec 2026,Hub D,Girls,Spanish,Academic support,15,5,0
+1004,Feb 2025,Hub B,Boys,Other,Leadership,11,11,0
+1005,Sep 2025,Hub D,Girls,Spanish,Academic support,19,16,1
+1006,May 2026,Hub D,Girls,Spanish,Soccer,11,7,0
+1007,Aug 2025,Hub A,Girls,Arabic,Soccer,15,18,1
+1008,Aug 2026,Hub B,Boys,Swahili / French,Soccer,11,0,0
+1009,Jan 2025,Hub C,Girls,Pashto / Dari,Soccer,8,19,1
+1010,Mar 2026,Hub D,Girls,Arabic,Soccer,14,9,0
+1011,Oct 2025,Hub A,Girls,Spanish,Academic support,14,16,0
+1012,Oct 2026,Hub A,Girls,Arabic,Leadership,14,12,0
+1013,Jan 2025,Hub A,Boys,Spanish,Academic support,14,10,1
+1014,Jan 2026,Hub D,Girls,Pashto / Dari,Soccer,11,6,0
+1015,Jan 2025,Hub B,Boys,Swahili / French,Academic support,9,11,0
+1016,Apr 2026,Hub A,Boys,Swahili / French,Soccer,10,10,1
+1017,Nov 2025,Hub C,Girls,Spanish,Soccer,8,6,1
+1018,Nov 2025,Hub B,Girls,Other,Academic support,17,10,0
+1019,Mar 2026,Hub C,Girls,Arabic,Leadership,12,12,1
+1020,Aug 2026,Hub C,Boys,Other,Academic support,12,11,1
+1021,Jul 2025,Hub A,Boys,Swahili / French,Soccer,9,12,0
+1022,Jan 2025,Hub A,Girls,Spanish,Leadership,16,7,1
+1023,Oct 2026,Hub A,Boys,Spanish,Academic support,12,14,1
+1024,Oct 2025,Hub A,Boys,Swahili / French,Soccer,11,17,1
+1025,Mar 2026,Hub A,Another identity,Pashto / Dari,Soccer,12,8,0
+1026,Sep 2025,Hub A,Another identity,Arabic,Soccer,16,12,1
+1027,Oct 2026,Hub C,Boys,Pashto / Dari,Leadership,15,11,1
+1028,Mar 2025,Hub A,Girls,Spanish,Soccer,11,14,1
+1029,Dec 2026,Hub A,Boys,Arabic,Soccer,15,2,1
+1030,Dec 2025,Hub B,Boys,Swahili / French,Soccer,15,9,0
+1031,Aug 2025,Hub A,Girls,Other,Soccer,14,14,1
+1032,Jun 2026,Hub C,Girls,Swahili / French,Soccer,15,12,1
+1033,Mar 2026,Hub A,Girls,Arabic,Leadership,10,13,1
+1034,Apr 2025,Hub D,Boys,Spanish,Leadership,11,8,0
+1035,Jul 2026,Hub D,Boys,Other,Soccer,12,5,1
+1036,Dec 2026,Hub B,Boys,Swahili / French,Soccer,13,11,1
+1037,Jul 2025,Hub A,Girls,Arabic,Academic support,12,10,1
+1038,May 2025,Hub A,Boys,Arabic,Soccer,11,9,1
+1039,Jul 2026,Hub B,Girls,Spanish,Leadership,13,4,1
+1040,Oct 2026,Hub A,Boys,Other,Soccer,13,8,1
+1041,Sep 2026,Hub C,Boys,Spanish,Soccer,9,4,0
+1042,Jan 2025,Hub A,Girls,Spanish,Soccer,9,10,1
+1043,Dec 2026,Hub D,Boys,Pashto / Dari,Academic support,12,22,1
+1044,Jan 2026,Hub A,Boys,Arabic,Academic support,19,11,0
+1045,Nov 2026,Hub C,Boys,Arabic,Soccer,14,12,1
+1046,Feb 2025,Hub C,Boys,Pashto / Dari,Academic support,19,18,1
+1047,Apr 2026,Hub A,Girls,Other,Academic support,13,15,1
+1048,Aug 2025,Hub A,Boys,Pashto / Dari,Academic support,16,12,0
+1049,Apr 2025,Hub A,Boys,Spanish,Soccer,13,12,0
+1050,Aug 2026,Hub B,Boys,Other,Academic support,11,8,1
+1051,Aug 2025,Hub D,Boys,Spanish,Soccer,14,10,0
+1052,Mar 2026,Hub C,Boys,Spanish,Soccer,11,2,0
+1053,Sep 2026,Hub A,Boys,Spanish,Soccer,19,12,1
+1054,Oct 2026,Hub C,Girls,Spanish,Academic support,14,4,1
+1055,Jan 2025,Hub B,Girls,Swahili / French,Soccer,14,9,1
+1056,Dec 2025,Hub C,Boys,Spanish,Soccer,14,16,1
+1057,Jul 2025,Hub D,Boys,Pashto / Dari,Soccer,12,7,0
+1058,Mar 2025,Hub D,Boys,Other,Soccer,13,3,0
+1059,Oct 2025,Hub C,Boys,Arabic,Academic support,10,12,1
+1060,Feb 2025,Hub C,Boys,Spanish,Academic support,17,11,0
+1061,Jun 2025,Hub B,Boys,Spanish,Soccer,13,9,1
+1062,Jan 2026,Hub D,Girls,Swahili / French,Leadership,13,20,1
+1063,Apr 2026,Hub A,Girls,Arabic,Soccer,19,7,1
+1064,Nov 2026,Hub A,Boys,Pashto / Dari,Soccer,14,6,1
+1065,Jun 2025,Hub C,Girls,Swahili / French,Academic support,16,7,1
+1066,Dec 2026,Hub A,Girls,Other,Leadership,13,4,0
+1067,May 2025,Hub B,Boys,Spanish,Soccer,16,17,1
+1068,Jul 2026,Hub A,Girls,Spanish,Soccer,14,5,1
+1069,Sep 2026,Hub A,Boys,Arabic,Leadership,16,15,0
+1070,Feb 2025,Hub C,Boys,Other,Leadership,17,11,1
+1071,Apr 2026,Hub C,Boys,Other,Soccer,15,4,1
+1072,May 2025,Hub D,Girls,Arabic,Academic support,11,15,0
+1073,Oct 2026,Hub D,Girls,Other,Academic support,13,8,1
+1074,Apr 2026,Hub A,Boys,Other,Academic support,13,3,0
+1075,Aug 2026,Hub C,Boys,Other,Soccer,11,13,0
+1076,Mar 2026,Hub C,Girls,Spanish,Soccer,13,6,0
+1077,Nov 2025,Hub B,Boys,Spanish,Academic support,14,8,1
+1078,Oct 2026,Hub C,Boys,Spanish,Soccer,11,20,1
+1079,Dec 2025,Hub D,Girls,Spanish,Academic support,15,5,1
+1080,Dec 2025,Hub A,Girls,Pashto / Dari,Academic support,13,6,1
+1081,Feb 2025,Hub A,Boys,Spanish,Academic support,13,8,1
+1082,Jul 2025,Hub A,Girls,Spanish,Leadership,13,14,1
+1083,Mar 2025,Hub A,Boys,Spanish,Soccer,12,15,1
+1084,Mar 2025,Hub A,Girls,Pashto / Dari,Leadership,10,5,1
+1085,Feb 2025,Hub A,Boys,Spanish,Academic support,13,8,1
+1086,Jul 2026,Hub D,Boys,Other,Leadership,9,11,1
+1087,May 2025,Hub C,Girls,Spanish,Academic support,12,14,1
+1088,Oct 2026,Hub B,Girls,Spanish,Soccer,14,5,0
+1089,Sep 2025,Hub C,Boys,Spanish,Soccer,9,5,0
+1090,Jun 2026,Hub D,Girls,Spanish,Leadership,11,14,0
+1091,Feb 2025,Hub D,Boys,Arabic,Soccer,17,13,1
+1092,Apr 2025,Hub B,Girls,Spanish,Soccer,19,12,1
+1093,Jul 2026,Hub C,Boys,Other,Soccer,15,11,1
+1094,Mar 2026,Hub B,Boys,Other,Soccer,11,17,1
+1095,Nov 2025,Hub A,Boys,Other,Academic support,13,17,1
+1096,Oct 2026,Hub D,Boys,Arabic,Soccer,12,5,0
+1097,Sep 2026,Hub A,Boys,Other,Soccer,12,17,1
+1098,Dec 2025,Hub A,Girls,Swahili / French,Leadership,17,5,1
+1099,May 2025,Hub C,Girls,Pashto / Dari,Academic support,13,11,1
+1100,Jan 2025,Hub D,Boys,Spanish,Soccer,16,16,0
+1101,Sep 2026,Hub A,Boys,Arabic,Soccer,15,15,1
+1102,Jul 2025,Hub D,Boys,Pashto / Dari,Leadership,12,8,0
+1103,Sep 2025,Hub B,Girls,Swahili / French,Soccer,13,12,1
+1104,Apr 2026,Hub A,Boys,Other,Soccer,12,14,1
+1105,Oct 2025,Hub A,Girls,Other,Academic support,18,11,0
+1106,Apr 2025,Hub C,Girls,Arabic,Academic support,9,14,1
+1107,Mar 2026,Hub D,Boys,Arabic,Soccer,13,7,1
+1108,Sep 2025,Hub D,Girls,Spanish,Soccer,14,20,0
+1109,Jun 2026,Hub D,Girls,Other,Soccer,15,7,1
+1110,Dec 2026,Hub D,Boys,Arabic,Soccer,10,14,1
+1111,May 2026,Hub A,Girls,Arabic,Soccer,16,10,1
+1112,Apr 2025,Hub A,Girls,Other,Leadership,15,7,1
+1113,Jun 2026,Hub A,Boys,Spanish,Soccer,11,21,0
+1114,Nov 2025,Hub B,Boys,Arabic,Academic support,13,6,1
+1115,Mar 2026,Hub C,Girls,Swahili / French,Academic support,13,10,1
+1116,Apr 2026,Hub A,Another identity,Arabic,Soccer,12,14,1
+1117,Jun 2026,Hub B,Girls,Swahili / French,Leadership,15,19,1
+1118,Jun 2025,Hub A,Boys,Other,Leadership,12,2,0
+1119,Aug 2025,Hub B,Boys,Spanish,Soccer,12,8,1
+1120,Aug 2026,Hub C,Another identity,Swahili / French,Soccer,10,9,0
+1121,Dec 2026,Hub B,Boys,Pashto / Dari,Soccer,12,6,0
+1122,May 2025,Hub C,Another identity,Spanish,Academic support,16,7,1
+1123,Jul 2025,Hub C,Girls,Spanish,Soccer,14,7,0
+1124,Mar 2026,Hub C,Girls,Swahili / French,Leadership,12,13,1
+1125,Mar 2026,Hub C,Girls,Spanish,Leadership,10,3,0
+1126,Jan 2025,Hub A,Girls,Spanish,Leadership,15,19,1
+1127,Jan 2025,Hub C,Boys,Spanish,Soccer,9,14,0
+1128,Dec 2026,Hub D,Girls,Spanish,Academic support,12,14,1
+1129,Oct 2025,Hub A,Boys,Other,Soccer,16,11,1
+1130,Jan 2026,Hub A,Girls,Other,Academic support,10,15,1
+1131,Sep 2025,Hub C,Boys,Pashto / Dari,Soccer,17,14,1
+1132,Jun 2025,Hub D,Girls,Arabic,Leadership,14,17,1
+1133,Aug 2025,Hub A,Boys,Swahili / French,Soccer,17,12,0
+1134,Apr 2025,Hub C,Boys,Swahili / French,Academic support,10,3,1
+1135,Mar 2025,Hub A,Girls,Spanish,Soccer,15,5,0
+1136,Jan 2025,Hub A,Boys,Spanish,Soccer,12,14,1
+1137,Apr 2025,Hub C,Girls,Swahili / French,Soccer,15,11,1
+1138,Jul 2025,Hub A,Boys,Swahili / French,Academic support,10,10,1
+1139,Oct 2026,Hub C,Boys,Pashto / Dari,Leadership,13,12,1
+1140,Sep 2026,Hub C,Girls,Pashto / Dari,Academic support,14,10,1
+1141,May 2026,Hub A,Girls,Swahili / French,Leadership,18,8,1
+1142,Jun 2025,Hub C,Boys,Arabic,Leadership,15,7,1
+1143,Jan 2026,Hub C,Boys,Other,Soccer,14,8,1
+1144,Nov 2026,Hub A,Boys,Other,Leadership,12,13,1
+1145,Aug 2026,Hub C,Boys,Spanish,Soccer,15,17,1
+1146,Dec 2026,Hub D,Girls,Arabic,Academic support,9,12,1
+1147,Oct 2025,Hub C,Girls,Arabic,Academic support,10,0,1
+1148,Feb 2026,Hub A,Boys,Swahili / French,Soccer,19,0,1
+1149,Nov 2026,Hub D,Boys,Other,Soccer,16,12,0
+1150,Mar 2025,Hub C,Boys,Spanish,Soccer,14,19,1
+1151,Sep 2025,Hub A,Girls,Arabic,Soccer,15,13,1
+1152,Sep 2025,Hub A,Boys,Swahili / French,Academic support,11,14,1
+1153,Dec 2025,Hub A,Girls,Pashto / Dari,Academic support,13,5,1
+1154,May 2026,Hub D,Boys,Pashto / Dari,Soccer,15,14,0
+1155,Apr 2025,Hub D,Girls,Spanish,Academic support,13,10,1
+1156,Sep 2025,Hub C,Girls,Pashto / Dari,Leadership,12,15,1
+1157,Oct 2025,Hub B,Girls,Spanish,Soccer,14,11,0
+1158,Apr 2026,Hub C,Girls,Other,Soccer,13,8,0
+1159,Apr 2026,Hub A,Boys,Swahili / French,Academic support,16,20,1
+1160,May 2026,Hub C,Boys,Spanish,Leadership,18,16,1
+1161,Sep 2025,Hub A,Boys,Spanish,Soccer,13,13,1
+1162,May 2025,Hub A,Girls,Pashto / Dari,Soccer,12,13,1
+1163,Jul 2026,Hub B,Girls,Other,Leadership,8,10,1
+1164,Aug 2025,Hub C,Girls,Pashto / Dari,Soccer,16,6,0
+1165,Sep 2026,Hub D,Boys,Other,Soccer,12,13,1
+1166,Apr 2026,Hub A,Boys,Swahili / French,Leadership,11,14,1
+1167,Feb 2026,Hub D,Girls,Spanish,Soccer,16,10,0
+1168,Jan 2026,Hub C,Boys,Swahili / French,Academic support,18,4,0
+1169,May 2025,Hub B,Boys,Spanish,Soccer,16,13,1
+1170,Jan 2026,Hub A,Girls,Arabic,Academic support,11,11,1
+1171,Feb 2026,Hub A,Boys,Pashto / Dari,Soccer,11,7,0
+1172,Mar 2025,Hub C,Girls,Arabic,Soccer,12,14,1
+1173,Aug 2026,Hub B,Another identity,Arabic,Soccer,10,12,1
+1174,Oct 2026,Hub B,Girls,Other,Soccer,16,16,0
+1175,Feb 2026,Hub C,Boys,Spanish,Academic support,8,14,1
+1176,Jan 2025,Hub A,Boys,Spanish,Leadership,12,7,1
+1177,Mar 2025,Hub C,Boys,Swahili / French,Soccer,10,12,1
+1178,Jul 2026,Hub B,Girls,Spanish,Soccer,12,13,1
+1179,Oct 2025,Hub B,Girls,Swahili / French,Soccer,12,9,1
+1180,Aug 2025,Hub B,Boys,Spanish,Leadership,16,22,1
+1181,Mar 2026,Hub B,Boys,Arabic,Soccer,8,10,1
+1182,Jul 2026,Hub B,Girls,Other,Leadership,12,15,1
+1183,Feb 2025,Hub B,Girls,Swahili / French,Leadership,12,18,1
+1184,Aug 2025,Hub B,Another identity,Spanish,Soccer,15,10,1
+1185,Nov 2025,Hub C,Girls,Pashto / Dari,Academic support,8,11,1
+1186,Aug 2026,Hub B,Girls,Arabic,Soccer,14,14,1
+1187,Jun 2026,Hub D,Another identity,Spanish,Leadership,12,4,0
+1188,Mar 2026,Hub D,Boys,Arabic,Soccer,15,13,1
+1189,Feb 2026,Hub B,Another identity,Spanish,Academic support,12,9,0
+1190,Dec 2026,Hub A,Girls,Arabic,Leadership,13,13,1
+1191,Oct 2025,Hub D,Girls,Pashto / Dari,Soccer,12,6,1
+1192,Jun 2026,Hub A,Boys,Spanish,Soccer,12,16,1
+1193,Oct 2026,Hub C,Boys,Pashto / Dari,Leadership,14,10,0
+1194,Oct 2026,Hub A,Girls,Other,Leadership,15,15,1
+1195,Oct 2026,Hub A,Girls,Other,Soccer,17,15,1
+1196,Sep 2025,Hub D,Girls,Spanish,Academic support,17,17,1
+1197,Sep 2025,Hub B,Boys,Other,Soccer,13,13,0
+1198,May 2026,Hub A,Boys,Spanish,Leadership,11,6,0
+1199,Jan 2025,Hub C,Boys,Other,Leadership,16,14,1
+1200,May 2026,Hub D,Girls,Other,Soccer,10,8,0
+1201,May 2025,Hub C,Girls,Other,Academic support,12,21,1
+1202,May 2025,Hub B,Girls,Spanish,Soccer,18,5,0
+1203,Jul 2026,Hub A,Girls,Other,Leadership,12,11,0
+1204,Jul 2026,Hub C,Boys,Other,Academic support,10,7,0
+1205,Aug 2026,Hub B,Girls,Swahili / French,Soccer,14,6,0
+1206,Feb 2026,Hub C,Boys,Arabic,Soccer,10,8,1
+1207,Aug 2025,Hub C,Boys,Pashto / Dari,Soccer,17,8,0
+1208,Nov 2026,Hub C,Boys,Other,Academic support,11,12,1
+1209,Nov 2026,Hub B,Girls,Other,Academic support,19,16,1
+1210,Jan 2026,Hub A,Girls,Spanish,Soccer,19,11,0
+1211,Nov 2025,Hub C,Boys,Other,Soccer,11,12,1
+1212,Sep 2026,Hub C,Boys,Other,Academic support,10,9,1
+1213,Dec 2025,Hub C,Girls,Other,Academic support,13,0,0
+1214,Aug 2025,Hub A,Boys,Swahili / French,Academic support,10,13,0
+1215,Mar 2025,Hub B,Girls,Spanish,Leadership,11,14,1
+1216,Sep 2025,Hub C,Another identity,Arabic,Soccer,9,12,1
+1217,Mar 2025,Hub C,Another identity,Other,Academic support,12,17,1
+1218,Feb 2026,Hub A,Girls,Spanish,Leadership,17,16,0
+1219,Mar 2026,Hub C,Girls,Arabic,Soccer,12,16,1
+1220,Feb 2025,Hub B,Boys,Other,Academic support,14,15,1
+1221,Nov 2025,Hub B,Boys,Swahili / French,Academic support,10,13,1
+1222,Nov 2025,Hub B,Girls,Other,Academic support,11,12,1
+1223,Sep 2025,Hub C,Girls,Other,Soccer,11,15,1
+1224,Oct 2026,Hub C,Boys,Arabic,Soccer,9,15,1
+1225,May 2025,Hub B,Girls,Arabic,Soccer,16,9,0
+1226,Apr 2026,Hub C,Boys,Arabic,Leadership,19,14,1
+1227,Jan 2025,Hub A,Boys,Other,Soccer,13,11,0
+1228,Nov 2026,Hub A,Boys,Arabic,Soccer,11,13,1
+1229,Sep 2026,Hub B,Boys,Arabic,Leadership,9,11,0
+1230,Nov 2026,Hub B,Boys,Arabic,Soccer,12,8,0
+1231,Feb 2026,Hub D,Girls,Swahili / French,Soccer,10,12,0
+1232,Mar 2025,Hub B,Girls,Swahili / French,Leadership,11,10,0
+1233,Aug 2026,Hub D,Girls,Arabic,Leadership,13,4,1
+1234,Jul 2025,Hub C,Boys,Arabic,Soccer,11,6,0
+1235,Apr 2025,Hub C,Boys,Arabic,Academic support,15,10,1
+1236,Jun 2026,Hub D,Boys,Spanish,Soccer,18,14,1
+1237,Aug 2025,Hub B,Boys,Swahili / French,Soccer,15,9,1
+1238,Nov 2025,Hub A,Girls,Spanish,Soccer,8,13,1
+1239,Nov 2026,Hub A,Girls,Arabic,Soccer,9,13,1
+1240,Aug 2026,Hub A,Boys,Arabic,Soccer,10,5,1
+1241,Apr 2026,Hub A,Girls,Spanish,Soccer,12,10,1
+1242,Dec 2025,Hub B,Boys,Other,Academic support,8,12,1
+1243,Mar 2026,Hub A,Boys,Arabic,Soccer,13,21,0
+1244,May 2025,Hub A,Boys,Spanish,Soccer,12,7,1
+1245,Feb 2026,Hub C,Girls,Spanish,Soccer,18,11,1
+1246,Jul 2025,Hub A,Boys,Spanish,Soccer,15,9,0
+1247,May 2025,Hub A,Boys,Other,Soccer,10,14,0
+1248,Feb 2026,Hub A,Boys,Pashto / Dari,Soccer,15,9,0
+1249,Nov 2026,Hub B,Boys,Spanish,Leadership,16,1,1
+1250,Oct 2026,Hub D,Girls,Spanish,Soccer,14,7,0
+1251,Oct 2026,Hub A,Boys,Arabic,Soccer,12,13,0
+1252,Jan 2025,Hub B,Girls,Pashto / Dari,Academic support,13,15,1
+1253,Jun 2025,Hub A,Boys,Arabic,Soccer,13,0,1
+1254,Jan 2026,Hub D,Boys,Pashto / Dari,Academic support,11,5,1
+1255,Jan 2025,Hub A,Boys,Spanish,Soccer,16,5,1
+1256,Feb 2026,Hub B,Boys,Pashto / Dari,Academic support,15,9,0
+1257,Mar 2025,Hub D,Girls,Arabic,Leadership,11,19,1
+1258,Oct 2026,Hub D,Boys,Arabic,Academic support,12,12,1
+1259,Mar 2025,Hub A,Another identity,Spanish,Soccer,13,10,0
+1260,Feb 2025,Hub D,Girls,Spanish,Soccer,11,13,1
+1261,Jun 2025,Hub C,Girls,Swahili / French,Academic support,13,16,1
+1262,Oct 2025,Hub A,Boys,Other,Soccer,12,15,1
+1263,Sep 2025,Hub D,Girls,Spanish,Leadership,11,15,1
+1264,Jun 2026,Hub C,Boys,Swahili / French,Soccer,13,12,0
+1265,Jun 2025,Hub B,Boys,Arabic,Academic support,8,8,1
+1266,May 2025,Hub C,Girls,Other,Academic support,10,14,1
+1267,Nov 2026,Hub B,Girls,Swahili / French,Soccer,10,16,1
+1268,Apr 2026,Hub D,Girls,Arabic,Soccer,13,11,0
+1269,Jun 2026,Hub A,Girls,Other,Soccer,10,11,1
+1270,Jul 2025,Hub B,Girls,Arabic,Soccer,11,12,1
+1271,Jan 2026,Hub C,Girls,Spanish,Soccer,18,4,0
+1272,Jan 2026,Hub C,Girls,Arabic,Leadership,11,12,1
+1273,May 2026,Hub A,Boys,Other,Academic support,8,11,1
+1274,Feb 2026,Hub B,Boys,Arabic,Soccer,15,11,0
+1275,Nov 2025,Hub B,Girls,Pashto / Dari,Leadership,19,14,0
+1276,Mar 2025,Hub C,Girls,Spanish,Soccer,10,10,1
+1277,Feb 2025,Hub A,Girls,Other,Soccer,15,8,0
+1278,Feb 2026,Hub D,Girls,Spanish,Leadership,12,13,0
+1279,Feb 2026,Hub B,Girls,Arabic,Soccer,13,17,1
+1280,Dec 2025,Hub C,Boys,Arabic,Soccer,10,5,1
+1281,Oct 2025,Hub A,Girls,Spanish,Academic support,19,14,0
+1282,Jun 2025,Hub D,Boys,Pashto / Dari,Academic support,10,13,0
+1283,Aug 2026,Hub B,Girls,Swahili / French,Leadership,13,17,1
+1284,Jan 2025,Hub B,Girls,Spanish,Soccer,16,14,1
+1285,Dec 2025,Hub D,Girls,Pashto / Dari,Soccer,9,3,1
+1286,Jul 2026,Hub B,Boys,Swahili / French,Academic support,18,11,1
+1287,Nov 2026,Hub B,Boys,Arabic,Soccer,17,20,1
+1288,Nov 2025,Hub A,Boys,Other,Soccer,8,14,0
+1289,Apr 2025,Hub C,Girls,Swahili / French,Academic support,12,12,1
+1290,Dec 2025,Hub B,Boys,Arabic,Soccer,8,15,1
+1291,Jan 2025,Hub B,Girls,Spanish,Soccer,18,5,1
+1292,Sep 2025,Hub A,Girls,Spanish,Soccer,10,4,1
+1293,Dec 2026,Hub A,Girls,Swahili / French,Academic support,14,12,1
+1294,Sep 2025,Hub A,Boys,Spanish,Academic support,14,7,0
+1295,Mar 2026,Hub C,Girls,Other,Soccer,12,12,1
+1296,Feb 2026,Hub D,Girls,Spanish,Soccer,12,13,0
+1297,Dec 2026,Hub A,Boys,Other,Soccer,13,12,1
+1298,Feb 2026,Hub A,Boys,Other,Academic support,9,8,0
+1299,Jul 2026,Hub A,Girls,Swahili / French,Soccer,9,12,1
+1300,Sep 2025,Hub B,Boys,Arabic,Leadership,11,13,1
+1301,Dec 2026,Hub A,Girls,Spanish,Soccer,13,18,1
+1302,Feb 2026,Hub A,Girls,Arabic,Academic support,8,12,1
+1303,Dec 2025,Hub B,Girls,Arabic,Soccer,11,6,0
+1304,Sep 2025,Hub B,Girls,Other,Leadership,9,12,0
+1305,Sep 2025,Hub C,Girls,Swahili / French,Soccer,13,12,1
+1306,Nov 2025,Hub C,Boys,Arabic,Soccer,11,10,1
+1307,Jun 2025,Hub B,Girls,Spanish,Soccer,12,12,0
+1308,Sep 2025,Hub D,Girls,Swahili / French,Soccer,13,11,1
+1309,Feb 2026,Hub B,Girls,Spanish,Soccer,12,20,0
+1310,Jan 2025,Hub C,Girls,Swahili / French,Soccer,12,10,1
+1311,Sep 2026,Hub A,Boys,Spanish,Leadership,12,16,1
+1312,Feb 2025,Hub B,Boys,Arabic,Leadership,10,11,1
+1313,Jul 2026,Hub C,Boys,Swahili / French,Soccer,9,0,1
+1314,Oct 2026,Hub B,Girls,Other,Soccer,11,14,0
+1315,Jul 2025,Hub B,Girls,Pashto / Dari,Soccer,15,8,0
+1316,Dec 2025,Hub A,Boys,Spanish,Soccer,11,8,1
+1317,Aug 2026,Hub B,Another identity,Pashto / Dari,Leadership,16,13,1
+1318,Apr 2025,Hub C,Girls,Arabic,Soccer,13,10,0
+1319,Nov 2026,Hub C,Girls,Spanish,Soccer,12,4,0
+1320,Apr 2026,Hub C,Girls,Arabic,Soccer,11,16,1
+1321,Feb 2026,Hub B,Girls,Swahili / French,Academic support,10,16,1
+1322,Sep 2026,Hub D,Girls,Spanish,Soccer,12,10,1
+1323,Jan 2026,Hub B,Boys,Arabic,Academic support,9,14,1
+1324,Sep 2025,Hub B,Girls,Spanish,Soccer,11,11,1
+1325,Mar 2026,Hub D,Boys,Pashto / Dari,Academic support,18,17,1
+1326,Nov 2025,Hub A,Girls,Arabic,Soccer,17,15,1
+1327,Mar 2025,Hub B,Girls,Swahili / French,Leadership,14,5,1
+1328,Nov 2026,Hub D,Boys,Arabic,Soccer,11,17,1
+1329,Mar 2026,Hub D,Boys,Swahili / French,Soccer,8,13,0
+1330,Nov 2026,Hub B,Girls,Arabic,Soccer,9,11,1
+1331,Jun 2025,Hub B,Girls,Other,Academic support,16,13,0
+1332,Aug 2026,Hub D,Boys,Arabic,Academic support,16,18,1
+1333,Jun 2026,Hub B,Boys,Arabic,Leadership,14,11,0
+1334,Dec 2025,Hub A,Boys,Swahili / French,Soccer,12,3,0
+1335,Jun 2025,Hub A,Boys,Spanish,Leadership,18,12,0
+1336,Sep 2025,Hub D,Boys,Pashto / Dari,Academic support,12,9,0
+1337,Apr 2025,Hub D,Boys,Pashto / Dari,Leadership,13,10,0
+1338,Feb 2025,Hub D,Boys,Other,Leadership,13,16,0
+1339,Feb 2025,Hub C,Boys,Arabic,Soccer,16,19,1
+1340,Jun 2026,Hub A,Boys,Spanish,Soccer,12,5,0
+1341,Jul 2026,Hub C,Boys,Arabic,Leadership,10,14,1
+1342,May 2025,Hub D,Boys,Other,Academic support,15,9,1
+1343,Nov 2026,Hub C,Girls,Spanish,Leadership,14,16,1
+1344,Jul 2026,Hub A,Girls,Arabic,Soccer,11,6,1
+1345,Jul 2025,Hub B,Girls,Other,Academic support,15,13,0
+1346,Sep 2026,Hub B,Boys,Arabic,Soccer,11,9,1
+1347,Oct 2025,Hub D,Girls,Arabic,Soccer,10,14,0
+1348,Dec 2025,Hub A,Another identity,Arabic,Soccer,15,11,0
+1349,May 2025,Hub C,Girls,Spanish,Academic support,10,14,0
+1350,Mar 2026,Hub B,Boys,Spanish,Leadership,14,8,1
+1351,May 2026,Hub B,Boys,Spanish,Academic support,15,11,0
+1352,Apr 2026,Hub A,Girls,Spanish,Soccer,15,10,0
+1353,Sep 2026,Hub D,Boys,Swahili / French,Soccer,8,14,1
+1354,Jul 2025,Hub B,Boys,Arabic,Soccer,8,19,0
+1355,Oct 2026,Hub D,Boys,Swahili / French,Academic support,13,10,1
+1356,Aug 2025,Hub B,Girls,Arabic,Soccer,13,11,1
+1357,Feb 2026,Hub D,Girls,Pashto / Dari,Soccer,15,8,0
+1358,Aug 2025,Hub C,Boys,Arabic,Academic support,15,5,1
+1359,Jul 2026,Hub B,Boys,Arabic,Soccer,8,15,1
+1360,Apr 2026,Hub D,Girls,Spanish,Soccer,9,14,1
+1361,Dec 2026,Hub B,Another identity,Pashto / Dari,Soccer,9,11,1
+1362,Sep 2026,Hub D,Girls,Spanish,Soccer,12,18,1
+1363,Jul 2025,Hub C,Another identity,Arabic,Soccer,19,10,1
+1364,Jun 2026,Hub B,Boys,Swahili / French,Soccer,10,11,1
+1365,Dec 2025,Hub C,Girls,Pashto / Dari,Leadership,15,7,1
+1366,Mar 2026,Hub B,Boys,Other,Academic support,16,5,0
+1367,Jun 2026,Hub A,Boys,Spanish,Soccer,14,23,1
+1368,Mar 2025,Hub D,Boys,Pashto / Dari,Soccer,9,12,0
+1369,Jun 2025,Hub A,Girls,Pashto / Dari,Leadership,10,10,0
+1370,Sep 2025,Hub B,Girls,Spanish,Academic support,13,9,0
+1371,Nov 2025,Hub C,Girls,Spanish,Soccer,18,14,1
+1372,Nov 2025,Hub C,Boys,Other,Leadership,9,8,1
+1373,Dec 2026,Hub B,Boys,Arabic,Leadership,8,1,1
+1374,May 2026,Hub C,Girls,Arabic,Soccer,16,19,1
+1375,Jan 2026,Hub A,Girls,Spanish,Leadership,14,13,1
+1376,Aug 2026,Hub B,Boys,Spanish,Soccer,13,8,0
+1377,Feb 2025,Hub A,Girls,Spanish,Soccer,12,9,0
+1378,Dec 2025,Hub C,Boys,Arabic,Soccer,16,8,1
+1379,Aug 2026,Hub A,Girls,Other,Academic support,14,16,1
+1380,Aug 2026,Hub C,Boys,Arabic,Academic support,15,16,1
+1381,Apr 2026,Hub C,Girls,Swahili / French,Soccer,11,10,1
+1382,Nov 2025,Hub B,Girls,Arabic,Academic support,9,9,1
+1383,Oct 2026,Hub A,Girls,Pashto / Dari,Soccer,14,8,1
+1384,Jun 2025,Hub D,Boys,Spanish,Leadership,17,10,0
+1385,Jun 2026,Hub D,Girls,Arabic,Leadership,11,12,1
+1386,Mar 2025,Hub D,Girls,Arabic,Academic support,11,15,1
+1387,Jun 2025,Hub C,Boys,Spanish,Leadership,14,14,1
+1388,Aug 2025,Hub D,Girls,Other,Soccer,15,13,1
+1389,May 2026,Hub A,Girls,Swahili / French,Soccer,14,12,0
+1390,Dec 2025,Hub B,Girls,Pashto / Dari,Leadership,14,21,1
+1391,Apr 2025,Hub C,Girls,Spanish,Academic support,12,3,1
+1392,Jun 2026,Hub A,Boys,Pashto / Dari,Leadership,15,11,0
+1393,Jun 2026,Hub C,Girls,Spanish,Soccer,14,5,1
+1394,Sep 2026,Hub A,Girls,Spanish,Soccer,13,10,1
+1395,Aug 2025,Hub D,Girls,Other,Leadership,15,14,0
+1396,Oct 2025,Hub C,Girls,Pashto / Dari,Soccer,14,10,0
+1397,Mar 2025,Hub C,Girls,Arabic,Academic support,14,2,0
+1398,Aug 2025,Hub D,Girls,Spanish,Academic support,10,3,0
+1399,Jun 2026,Hub A,Boys,Spanish,Soccer,18,5,1
+1400,Jan 2026,Hub D,Girls,Other,Academic support,17,9,1

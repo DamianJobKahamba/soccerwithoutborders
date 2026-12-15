@@ -1,0 +1,14 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Hub: Hub B vs Hub A,0.676,0.487,0.936,0.0186
+Hub: Hub C vs Hub A,1.406,0.988,2.0,0.0584
+Hub: Hub D vs Hub A,0.499,0.356,0.701,0.0001
+Gender: Boys vs Girls,0.885,0.689,1.136,0.3369
+Gender: Another identity vs Girls,1.15,0.62,2.131,0.6579
+Home language: Arabic vs Spanish,1.112,0.782,1.582,0.5552
+Home language: Swahili / French vs Spanish,1.274,0.862,1.884,0.2241
+Home language: Pashto / Dari vs Spanish,0.921,0.624,1.36,0.6801
+Home language: Other vs Spanish,0.794,0.56,1.125,0.1939
+Program type: Academic support vs Soccer,1.678,1.24,2.271,0.0008
+Program type: Leadership vs Soccer,1.489,1.076,2.06,0.0163
+Age at entry (per +1 SD = 2.8 years),0.876,0.776,0.99,0.0337
+Sessions in first 60 days (per +1 SD = 4.8 sessions),2.363,2.058,2.712,0.0
